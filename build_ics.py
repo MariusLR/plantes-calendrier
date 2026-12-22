@@ -58,7 +58,7 @@ def planning():
                 r = p.get("regle_" + s, p["regle"])
                 if "alterne" in p:
                     r = p["alterne"][nb[p["id"]] % 2]
-                liste.append({"id": p["id"], "nom": p["nom"], "court": p["court"],
+                liste.append({"id": p["id"], "nom": p["nom"], "court": p["court"], "besoin": p["besoin"],
                               "pluie": p.get("pluie", False), "regle": r, "ecart": e})
                 dernier[p["id"]] = d
                 nb[p["id"]] += 1
@@ -72,13 +72,13 @@ def lien(ancre):
 
 
 def groupes(ps):
-    """Regroupe par type d'eau (l'emplacement change trop souvent), en paquets assez courts pour tenir dans un titre."""
-    for pluie in (False, True):
-        g = [p for p in ps if p["pluie"] == pluie]
+    """Regroupe par besoin, noms des plantes en premier, en paquets assez courts pour tenir dans un titre."""
+    for besoin, libelle in CFG["besoins"].items():
+        g = [p for p in ps if p["besoin"] == besoin]
         n = -(-len(g) // CFG["par_evenement"])
         for i in range(n):
             paquet = g[i * len(g) // n:(i + 1) * len(g) // n]
-            yield f"{'pluie' if pluie else 'normal'}-{i}", ", ".join(p["court"] for p in paquet) + (" (eau de pluie)" if pluie else ""), paquet
+            yield f"{besoin}-{i}", ", ".join(p["court"] for p in paquet) + f" · {libelle}", paquet
 
 
 def texte(ps):
