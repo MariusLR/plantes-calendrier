@@ -73,13 +73,12 @@ def lien(ancre):
 
 def groupes(ps):
     """Regroupe par type d'eau (l'emplacement change trop souvent), en paquets assez courts pour tenir dans un titre."""
-    for pluie, titre in ((False, "ARROSER"), (True, "EAU DE PLUIE")):
+    for pluie in (False, True):
         g = [p for p in ps if p["pluie"] == pluie]
         n = -(-len(g) // CFG["par_evenement"])
         for i in range(n):
             paquet = g[i * len(g) // n:(i + 1) * len(g) // n]
-            num = f" {i + 1}/{n}" if n > 1 else ""
-            yield f"{'pluie' if pluie else 'normal'}-{i}", f"{titre}{num} : " + ", ".join(p["court"] for p in paquet), paquet
+            yield f"{'pluie' if pluie else 'normal'}-{i}", ", ".join(p["court"] for p in paquet) + (" (eau de pluie)" if pluie else ""), paquet
 
 
 def texte(ps):
