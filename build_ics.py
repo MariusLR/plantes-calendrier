@@ -58,7 +58,7 @@ def planning():
                 r = p.get("regle_" + s, p["regle"])
                 if "alterne" in p:
                     r = p["alterne"][nb[p["id"]] % 2]
-                liste.append({"id": p["id"], "nom": p["nom"], "court": p["court"], "piece": p["piece"],
+                liste.append({"id": p["id"], "nom": p["nom"], "court": p["court"],
                               "pluie": p.get("pluie", False), "regle": r, "ecart": e})
                 dernier[p["id"]] = d
                 nb[p["id"]] += 1
@@ -71,19 +71,23 @@ def lien(ancre):
     return f"{CFG['page']}#{ancre}"
 
 
-def titre(zone, ps):
-    """Tout doit se lire sans ouvrir l'événement : zone, plantes, puis celles à l'eau de pluie."""
-    noms = lambda pluie: ", ".join(p["court"] for p in ps if p["pluie"] == pluie)
-    return f"🪴 {zone.upper()} : " + " · ".join(x for x in (noms(False), noms(True) and "🌧️ " + noms(True)) if x)
+def groupes(ps):
+    """Regroupe par type d'eau (l'emplacement change trop souvent), en paquets assez courts pour tenir dans un titre."""
+    for pluie, titre in ((False, "ARROSER"), (True, "EAU DE PLUIE")):
+        g = [p for p in ps if p["pluie"] == pluie]
+        n = -(-len(g) // CFG["par_evenement"])
+        for i in range(n):
+            paquet = g[i * len(g) // n:(i + 1) * len(g) // n]
+            num = f" {i + 1}/{n}" if n > 1 else ""
+            yield f"{'pluie' if pluie else 'normal'}-{i}", f"{titre}{num} : " + ", ".join(p["court"] for p in paquet), paquet
 
 
 def texte(ps):
     t = ["Vérifie la terre avant d'arroser. Encore humide ? Laisse, et regarde de nouveau au prochain passage."]
-    if any(p["pluie"] for p in ps):
-        t.append("🌧️ = eau de pluie, déminéralisée ou osmosée uniquement, jamais l'eau du robinet.")
+    if ps[0]["pluie"]:
+        t.append("Eau de pluie, déminéralisée ou osmosée uniquement, jamais l'eau du robinet.")
     for p in ps:
-        t += ["", f"{'🌧️ ' if p['pluie'] else ''}{p['nom']} · {p['piece'].lower()}", p["regle"][0].upper() + p["regle"][1:],
-              lien("plante-" + p["id"])]
+        t += ["", p["nom"], p["regle"][0].upper() + p["regle"][1:], lien("plante-" + p["id"])]
     return "\n".join(t)
 
 
@@ -118,13 +122,8 @@ def main():
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Plantes//Arrosage//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
          "X-WR-CALNAME:Plantes", "X-WR-TIMEZONE:Europe/Paris", "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"]
     for j in pl:
-        rang = 0
-        for i, (zone, pieces) in enumerate(CFG["zones"].items()):
-            ps = [p for p in j["plantes"] if p["piece"] in pieces]
-            if ps:
-                L += evenement(f"{j['date']}-{i}", D(j["date"]), rang, titre(zone, ps), texte(ps),
-                               lien("passage-" + j["date"]), now)
-                rang += 1
+        for rang, (cle, titre, ps) in enumerate(groupes(j["plantes"])):
+            L += evenement(f"{j['date']}-{cle}", D(j["date"]), rang, titre, texte(ps), lien("passage-" + j["date"]), now)
     for r in CFG["rappels"]:
         u = lien("plante-" + r["plante"])
         L += evenement("rappel-" + r["date"], D(r["date"]), 0, r["titre"], r["texte"] + "\n" + u, u, now)

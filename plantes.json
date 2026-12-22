@@ -5,8 +5,7 @@
  "jours": {"hiver": ["mer","dim"], "mi_saison": ["mer","ven","dim"], "ete": ["lun","mer","ven","dim"]},
  "canicules": [],
  "page": "https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3",
- "zones": {"Dehors": ["Rebord ouest","Balcon"], "Cuisine": ["Cuisine et mezzanine"], "Table": ["Table du salon"], "Salon": ["Fenêtre est","Meuble du salon"], "Chambre et salle de bain": ["Chambre","Salle de bain"]},
- "pieces": ["Rebord ouest","Balcon","Cuisine et mezzanine","Fenêtre est","Table du salon","Meuble du salon","Chambre","Salle de bain"],
+ "par_evenement": 5,
  "plantes": [
   {"id":"1","court":"Beaucarnéa","nom":"Beaucarnéa","espece":"Beaucarnea recurvata","piece":"Meuble du salon","hiver":[35,42],"mi_saison":[21,28],"ete":[14,21],"canicule":[13,15],"regle":"si le terreau est sec en profondeur"},
   {"id":"2","court":"Caféier","nom":"Caféier","espece":"Coffea arabica","piece":"Meuble du salon","hiver":[8,10],"mi_saison":[6,8],"ete":[4,5],"canicule":[2,3],"soif":true,"regle":"dès que 1-2 cm sont secs"},
@@ -36,7 +35,7 @@
   {"id":"25","court":"Jardinière suspendue","nom":"Jardinière suspendue","espece":"Hedera helix, Tradescantia zebrina, Hoya","piece":"Cuisine et mezzanine","hiver":[12,16],"mi_saison":[8,10],"ete":[6,7],"canicule":[4,5],"alterne":["un demi-verre chacun pour le lierre et le tradescantia, rien pour le hoya","un demi-verre chacun pour le lierre et le tradescantia, un peu pour le hoya"],"regle":"pas de trou au fond : petites quantités"}
  ],
  "rappels": [
-  {"date":"2026-12-23","titre":"🪴 TEST : tes alertes plantes fonctionnent","texte":"Si ton téléphone a sonné, tout est bon. Rien à arroser aujourd'hui. Essaie aussi un lien :","plante":"6"},
-  {"date":"2027-10-31","titre":"🪴 SORTIR le sarracénia au pot rouge","texte":"Il rejoint les deux autres sur le rebord ouest pour sa dormance.","plante":"6"}
+  {"date":"2026-12-23","titre":"TEST : tes alertes plantes fonctionnent","texte":"Si ton téléphone a sonné, tout est bon. Rien à arroser aujourd'hui. Essaie aussi ce lien :","plante":"6"},
+  {"date":"2027-10-31","titre":"SORTIR le sarracénia au pot rouge","texte":"Il rejoint les deux autres sur le rebord ouest pour sa dormance.","plante":"6"}
  ]
 }
