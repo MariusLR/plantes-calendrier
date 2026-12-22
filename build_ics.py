@@ -72,13 +72,15 @@ def lien(ancre):
 
 
 def groupes(ps):
-    """Regroupe par besoin, noms des plantes en premier, en paquets assez courts pour tenir dans un titre."""
-    for besoin, libelle in CFG["besoins"].items():
-        g = [p for p in ps if p["besoin"] == besoin]
+    """Regroupe par type d'eau, noms des plantes en premier, en paquets assez courts pour tenir dans un titre.
+    Dans chaque groupe, les plantes au même besoin se suivent."""
+    ordre = list(CFG["besoins"])
+    for pluie, suffixe in ((False, ""), (True, " · eau de pluie")):
+        g = sorted((p for p in ps if p["pluie"] == pluie), key=lambda p: ordre.index(p["besoin"]))
         n = -(-len(g) // CFG["par_evenement"])
         for i in range(n):
             paquet = g[i * len(g) // n:(i + 1) * len(g) // n]
-            yield f"{besoin}-{i}", ", ".join(p["court"] for p in paquet) + f" · {libelle}", paquet
+            yield f"{'pluie' if pluie else 'normal'}-{i}", ", ".join(p["court"] for p in paquet) + suffixe, paquet
 
 
 def texte(ps):
