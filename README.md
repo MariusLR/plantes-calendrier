@@ -9,6 +9,8 @@ Calendrier d'arrosage, auquel l'iPhone est abonné.
 
 Les plantes sont dans le titre des événements, regroupées par type d'eau (5 au maximum par événement). Toutes les alertes sonnent à l'heure de passage.
 
+Passages en semaine uniquement (réglage `jours`), sauf en canicule où ils sont quotidiens.
+
 Intervalles en jours, `[minimum, maximum]`. Hiver : novembre à février. Été : juin à août. Mi-saison : le reste.
 
 - **Canicule** : ajouter `{"du": "AAAA-MM-JJ", "au": "AAAA-MM-JJ"}` dans `canicules`, puis relancer le script.

@@ -75,18 +75,16 @@ def groupes(ps):
     """Regroupe par type d'eau, noms des plantes en premier, en paquets assez courts pour tenir dans un titre.
     Dans chaque groupe, les plantes au même besoin se suivent."""
     ordre = list(CFG["besoins"])
-    for pluie, suffixe in ((False, ""), (True, " · eau de pluie")):
+    for pluie in (False, True):
         g = sorted((p for p in ps if p["pluie"] == pluie), key=lambda p: ordre.index(p["besoin"]))
         n = -(-len(g) // CFG["par_evenement"])
         for i in range(n):
             paquet = g[i * len(g) // n:(i + 1) * len(g) // n]
-            yield f"{'pluie' if pluie else 'normal'}-{i}", ", ".join(p["court"] for p in paquet) + suffixe, paquet
+            yield f"{'pluie' if pluie else 'normal'}-{i}", ", ".join(p["court"] for p in paquet), paquet
 
 
 def texte(ps):
     t = ["Vérifie la terre avant d'arroser. Encore humide ? Laisse, et regarde de nouveau au prochain passage."]
-    if ps[0]["pluie"]:
-        t.append("Eau de pluie, déminéralisée ou osmosée uniquement, jamais l'eau du robinet.")
     for p in ps:
         t += ["", p["nom"], p["regle"][0].upper() + p["regle"][1:], lien("plante-" + p["id"])]
     return "\n".join(t)

@@ -2,7 +2,7 @@
  "heure": "11:00",
  "depart": "2026-12-21",
  "fin": "2027-12-31",
- "jours": {"hiver": ["mer","dim"], "mi_saison": ["mer","ven","dim"], "ete": ["lun","mer","ven","dim"]},
+ "jours": {"hiver": ["lun","jeu"], "mi_saison": ["lun","mer","ven"], "ete": ["lun","mer","ven"]},
  "canicules": [],
  "page": "https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3",
  "par_evenement": 5,
@@ -13,7 +13,7 @@
   {"id":"3","besoin":"surface","court":"Ficus benjamina","nom":"Ficus benjamina","espece":"Ficus benjamina","piece":"Meuble du salon","hiver":[10,14],"mi_saison":[7,10],"ete":[5,7],"canicule":[3,4],"regle":"si 2-3 cm sont secs"},
   {"id":"4","besoin":"pluie","court":"Sarracénia pot gris","nom":"Sarracénia pot gris","espece":"Sarracenia","piece":"Rebord ouest","pluie":true,"soif":true,"hiver":[7,10],"mi_saison":[4,5],"ete":[2,3],"canicule":[1,1],"regle":"garder 1-2 cm d'eau au fond","regle_hiver":"vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide"},
   {"id":"5","besoin":"pluie","court":"Sarracénia pot vert","nom":"Sarracénia pot vert (taillé)","espece":"Sarracenia, hybride","piece":"Rebord ouest","pluie":true,"soif":true,"hiver":[7,10],"mi_saison":[4,5],"ete":[2,3],"canicule":[1,1],"regle":"garder 1-2 cm d'eau au fond, vérifier les cochenilles à la base","regle_hiver":"vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base"},
-  {"id":"6","besoin":"pluie","court":"Sarracénia pot rouge","nom":"Sarracénia pot rouge","espece":"Sarracenia, hybride","piece":"Cuisine et mezzanine","pluie":true,"soif":true,"hiver":[5,7],"mi_saison":[3,5],"ete":[2,3],"canicule":[1,1],"regle":"garder 1-2 cm d'eau au fond","regle_hiver":"garder le substrat humide, sans le noyer","ensuite":{"des":"2027-10-31","piece":"Rebord ouest","hiver":[7,10],"regle_hiver":"vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide"}},
+  {"id":"6","besoin":"pluie","court":"Sarracénia pot rouge","nom":"Sarracénia pot rouge","espece":"Sarracenia, hybride","piece":"Cuisine et mezzanine","pluie":true,"soif":true,"hiver":[5,7],"mi_saison":[3,5],"ete":[2,3],"canicule":[1,1],"regle":"garder 1-2 cm d'eau au fond","regle_hiver":"garder le substrat humide, sans le noyer","ensuite":{"des":"2027-10-29","piece":"Rebord ouest","hiver":[7,10],"regle_hiver":"vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide"}},
   {"id":"7","besoin":"pluie","court":"Bloody Mary","nom":"Népenthès 'Bloody Mary'","espece":"Nepenthes 'Bloody Mary'","piece":"Cuisine et mezzanine","pluie":true,"soif":true,"hiver":[7,10],"mi_saison":[5,7],"ete":[3,4],"canicule":[2,2],"regle":"par le dessus, puis vider l'eau écoulée"},
   {"id":"8","besoin":"pluie","court":"Népenthès terre cuite","nom":"Népenthès terre cuite","espece":"Nepenthes × ventrata (probable)","piece":"Cuisine et mezzanine","pluie":true,"soif":true,"hiver":[7,9],"mi_saison":[5,6],"ete":[3,4],"canicule":[2,2],"regle":"par le dessus, puis vider l'eau écoulée"},
   {"id":"9","besoin":"pluie","court":"Grand népenthès","nom":"Grand népenthès","espece":"Nepenthes, variété à confirmer","piece":"Fenêtre est","pluie":true,"soif":true,"hiver":[5,7],"mi_saison":[4,5],"ete":[2,3],"canicule":[1,2],"regle":"le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min"},
@@ -37,6 +37,6 @@
  ],
  "rappels": [
   {"date":"2026-12-23","titre":"TEST : tes alertes plantes fonctionnent","texte":"Si ton téléphone a sonné, tout est bon. Rien à arroser aujourd'hui. Essaie aussi ce lien :","plante":"6"},
-  {"date":"2027-10-31","titre":"SORTIR le sarracénia au pot rouge","texte":"Il rejoint les deux autres sur le rebord ouest pour sa dormance.","plante":"6"}
+  {"date":"2027-10-29","titre":"SORTIR le sarracénia au pot rouge","texte":"Il rejoint les deux autres sur le rebord ouest pour sa dormance.","plante":"6"}
  ]
 }
