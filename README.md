@@ -7,6 +7,8 @@ Calendrier d'arrosage, auquel l'iPhone est abonné.
 - `planning.json` : les passages calculés, date par date
 - `build_ics.py` : génère `plantes.ics` et `planning.json` à partir de `plantes.json` (`python3 build_ics.py`)
 
+Un événement par zone et par passage, avec les plantes dans le titre. Toutes les alertes sonnent à l'heure de passage.
+
 Intervalles en jours, `[minimum, maximum]`. Hiver : novembre à février. Été : juin à août. Mi-saison : le reste.
 
 - **Canicule** : ajouter `{"du": "AAAA-MM-JJ", "au": "AAAA-MM-JJ"}` dans `canicules`, puis relancer le script.

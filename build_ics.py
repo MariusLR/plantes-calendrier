@@ -58,7 +58,7 @@ def planning():
                 r = p.get("regle_" + s, p["regle"])
                 if "alterne" in p:
                     r = p["alterne"][nb[p["id"]] % 2]
-                liste.append({"id": p["id"], "nom": p["nom"], "piece": p["piece"],
+                liste.append({"id": p["id"], "nom": p["nom"], "court": p["court"], "piece": p["piece"],
                               "pluie": p.get("pluie", False), "regle": r, "ecart": e})
                 dernier[p["id"]] = d
                 nb[p["id"]] += 1
@@ -67,14 +67,23 @@ def planning():
     return out
 
 
-def texte(j):
-    t = ["Vérifie le terreau avant d'arroser. Encore humide ? Laisse, et regarde de nouveau au prochain passage."]
-    if any(p["pluie"] for p in j["plantes"]):
-        t.append("💧 = eau de pluie, déminéralisée ou osmosée uniquement, jamais l'eau du robinet.")
-    for piece in CFG["pieces"]:
-        ps = [p for p in j["plantes"] if p["piece"] == piece]
-        if ps:
-            t += ["", piece.upper()] + [f"• {'💧 ' if p['pluie'] else ''}{p['nom']} : {p['regle']}" for p in ps]
+def lien(ancre):
+    return f"{CFG['page']}#{ancre}"
+
+
+def titre(zone, ps):
+    """Tout doit se lire sans ouvrir l'événement : zone, plantes, puis celles à l'eau de pluie."""
+    noms = lambda pluie: ", ".join(p["court"] for p in ps if p["pluie"] == pluie)
+    return f"🪴 {zone.upper()} : " + " · ".join(x for x in (noms(False), noms(True) and "🌧️ " + noms(True)) if x)
+
+
+def texte(ps):
+    t = ["Vérifie la terre avant d'arroser. Encore humide ? Laisse, et regarde de nouveau au prochain passage."]
+    if any(p["pluie"] for p in ps):
+        t.append("🌧️ = eau de pluie, déminéralisée ou osmosée uniquement, jamais l'eau du robinet.")
+    for p in ps:
+        t += ["", f"{'🌧️ ' if p['pluie'] else ''}{p['nom']} · {p['piece'].lower()}", p["regle"][0].upper() + p["regle"][1:],
+              lien("plante-" + p["id"])]
     return "\n".join(t)
 
 
@@ -92,14 +101,15 @@ def plier(l):
     return out + [cur]
 
 
-def evenement(uid, d, titre, desc, maintenant):
+def evenement(uid, d, rang, titre, desc, url, maintenant):
+    """rang : créneau de 30 min après l'heure de passage. Toutes les alertes sonnent à l'heure de passage."""
     h, m = map(int, CFG["heure"].split(":"))
-    deb = datetime.combine(d, time(h, m), PARIS).astimezone(timezone.utc)
+    deb = datetime.combine(d, time(h, m), PARIS).astimezone(timezone.utc) + timedelta(minutes=30 * rang)
     f = "%Y%m%dT%H%M%SZ"
     return ["BEGIN:VEVENT", f"UID:{uid}@plantes-calendrier", f"DTSTAMP:{maintenant:{f}}", f"LAST-MODIFIED:{maintenant:{f}}",
             f"DTSTART:{deb:{f}}", f"DTEND:{deb + timedelta(minutes=30):{f}}", f"SUMMARY:{esc(titre)}",
-            f"DESCRIPTION:{esc(desc)}", "TRANSP:TRANSPARENT", "BEGIN:VALARM", "ACTION:DISPLAY",
-            f"DESCRIPTION:{esc(titre)}", "TRIGGER:PT0M", "END:VALARM", "END:VEVENT"]
+            f"DESCRIPTION:{esc(desc)}", f"URL;VALUE=URI:{url}", "TRANSP:TRANSPARENT", "BEGIN:VALARM", "ACTION:DISPLAY",
+            f"DESCRIPTION:{esc(titre)}", f"TRIGGER:-PT{30 * rang}M" if rang else "TRIGGER:PT0M", "END:VALARM", "END:VEVENT"]
 
 
 def main():
@@ -108,12 +118,16 @@ def main():
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Plantes//Arrosage//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
          "X-WR-CALNAME:Plantes", "X-WR-TIMEZONE:Europe/Paris", "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"]
     for j in pl:
-        n = len(j["plantes"])
-        noms = ", ".join(p["nom"] for p in j["plantes"][:2]) + ("…" if n > 2 else "")
-        titre = f"🌿 {'Canicule · ' if j['saison'] == 'canicule' else ''}{n} plante{'s' * (n > 1)} à vérifier · {noms}"
-        L += evenement(j["date"], D(j["date"]), titre, texte(j), now)
-    for i, r in enumerate(CFG["rappels"]):
-        L += evenement(f"rappel-{r['date']}-{i}", D(r["date"]), r["titre"], r["texte"], now)
+        rang = 0
+        for i, (zone, pieces) in enumerate(CFG["zones"].items()):
+            ps = [p for p in j["plantes"] if p["piece"] in pieces]
+            if ps:
+                L += evenement(f"{j['date']}-{i}", D(j["date"]), rang, titre(zone, ps), texte(ps),
+                               lien("passage-" + j["date"]), now)
+                rang += 1
+    for r in CFG["rappels"]:
+        u = lien("plante-" + r["plante"])
+        L += evenement("rappel-" + r["date"], D(r["date"]), 0, r["titre"], r["texte"] + "\n" + u, u, now)
     L.append("END:VCALENDAR")
     (ICI / "plantes.ics").write_bytes(("\r\n".join(x for l in L for x in plier(l)) + "\r\n").encode())
     (ICI / "planning.json").write_text(json.dumps(pl, ensure_ascii=False, indent=0), encoding="utf-8")
