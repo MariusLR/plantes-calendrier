@@ -142,6 +142,24 @@
 "ecart": 14
 },
 {
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 7
+},
+{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -254,24 +272,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "4",
-"nom": "Sarracénia pot gris",
-"court": "Sarracénia pot gris",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 10
-},
-{
-"id": "5",
-"nom": "Sarracénia pot vert (taillé)",
-"court": "Sarracénia pot vert",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 10
 },
 {
 "id": "7",
@@ -427,7 +427,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 7
+"ecart": 10
 },
 {
 "id": "5",
@@ -436,7 +436,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 7
+"ecart": 10
 },
 {
 "id": "7",
@@ -13253,6 +13253,147 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 39
+}
+]
+},
+{
+"date": "2027-12-30",
+"saison": "hiver",
+"plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 7
+},
+{
+"id": "6",
+"nom": "Sarracénia pot rouge",
+"court": "Sarracénia pot rouge",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "7",
+"nom": "Népenthès 'Bloody Mary'",
+"court": "Bloody Mary",
+"besoin": "pluie",
+"pluie": true,
+"regle": "par le dessus, puis vider l'eau écoulée",
+"ecart": 7
+},
+{
+"id": "8",
+"nom": "Népenthès terre cuite",
+"court": "Népenthès terre cuite",
+"besoin": "pluie",
+"pluie": true,
+"regle": "par le dessus, puis vider l'eau écoulée",
+"ecart": 7
+},
+{
+"id": "9",
+"nom": "Grand népenthès",
+"court": "Grand népenthès",
+"besoin": "pluie",
+"pluie": true,
+"regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
+"ecart": 7
+},
+{
+"id": "12",
+"nom": "Basilic",
+"court": "Basilic",
+"besoin": "surface",
+"pluie": false,
+"regle": "un peu d'eau, si 2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "16",
+"nom": "Capillaire",
+"court": "Capillaire",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que la surface sèche, puis vider le cache-pot",
+"ecart": 7
+},
+{
+"id": "18a",
+"nom": "Grand schefflera",
+"court": "Schefflera",
+"besoin": "surface",
+"pluie": false,
+"regle": "tout le bac, si 4-5 cm sont secs",
+"ecart": 17
+},
+{
+"id": "18b",
+"nom": "Mimosa sensitif",
+"court": "Mimosa",
+"besoin": "humide",
+"pluie": false,
+"regle": "un petit verre à son pied, sans tremper le bac",
+"ecart": 7
+},
+{
+"id": "19",
+"nom": "Alocasia",
+"court": "Alocasia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider le cache-pot",
+"ecart": 10
+},
+{
+"id": "20",
+"nom": "Collier de perles",
+"court": "Collier de perles",
+"besoin": "sec",
+"pluie": false,
+"regle": "très peu, si tout est sec et les perles un peu fripées",
+"ecart": 17
+},
+{
+"id": "22",
+"nom": "Ceropegia (jeune)",
+"court": "Ceropegia jeune",
+"besoin": "sec",
+"pluie": false,
+"regle": "si tout est sec et les feuilles souples",
+"ecart": 14
+},
+{
+"id": "23",
+"nom": "Callisia",
+"court": "Callisia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
+"ecart": 7
 }
 ]
 }
