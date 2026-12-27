@@ -142,24 +142,6 @@
 "ecart": 14
 },
 {
-"id": "4",
-"nom": "Sarracénia pot gris",
-"court": "Sarracénia pot gris",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 7
-},
-{
-"id": "5",
-"nom": "Sarracénia pot vert (taillé)",
-"court": "Sarracénia pot vert",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 7
-},
-{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -272,6 +254,24 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 10
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 10
 },
 {
 "id": "7",
@@ -427,7 +427,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 10
+"ecart": 7
 },
 {
 "id": "5",
@@ -436,7 +436,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 10
+"ecart": 7
 },
 {
 "id": "7",
