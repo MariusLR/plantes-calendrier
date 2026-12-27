@@ -303,8 +303,8 @@
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 18
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 21
 },
 {
 "id": "6",
@@ -366,8 +366,8 @@
 "court": "Ficus longifolia",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 18
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 21
 },
 {
 "id": "18b",
@@ -604,15 +604,6 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 25
-},
-{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -673,6 +664,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 29
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -724,15 +724,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 17
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -758,15 +749,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 17
 },
 {
 "id": "23",
@@ -800,6 +782,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 21
 },
 {
 "id": "6",
@@ -872,6 +863,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 21
 },
 {
 "id": "18b",
@@ -1114,15 +1114,6 @@
 "ecart": 7
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 18
-},
-{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -1157,15 +1148,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 14
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 25
 },
 {
 "id": "12",
@@ -1211,15 +1193,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 18
 },
 {
 "id": "18b",
@@ -1315,6 +1288,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 21
+},
+{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -1342,6 +1324,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 28
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -1367,6 +1358,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 21
 },
 {
 "id": "18b",
@@ -1462,15 +1462,6 @@
 "ecart": 7
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -1561,15 +1552,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -1628,15 +1610,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 6
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 16
 },
 {
 "id": "14",
@@ -1768,6 +1741,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "13",
 "nom": "Boutures de schefflera (×2)",
 "court": "Boutures",
@@ -1775,6 +1757,15 @@
 "pluie": false,
 "regle": "changer l'eau ; en pot quand les racines font 3-5 cm",
 "ecart": 7
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -1924,22 +1915,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 11
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 18
 },
 {
 "id": "18a",
@@ -2158,15 +2140,6 @@
 "ecart": 9
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 16
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -2245,6 +2218,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "13",
 "nom": "Boutures de schefflera (×2)",
 "court": "Boutures",
@@ -2252,6 +2234,15 @@
 "pluie": false,
 "regle": "changer l'eau ; en pot quand les racines font 3-5 cm",
 "ecart": 7
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -2277,15 +2268,6 @@
 "date": "2027-03-24",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -2366,15 +2348,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -2575,6 +2548,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 19
+},
+{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -2635,15 +2617,6 @@
 "ecart": 4
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -2700,8 +2673,8 @@
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
 },
 {
 "id": "14",
@@ -2718,8 +2691,8 @@
 "court": "Ficus longifolia",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "18a",
@@ -3025,15 +2998,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 11
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -3088,15 +3052,6 @@
 "ecart": 9
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -3122,15 +3077,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 4
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
 },
 {
 "id": "18a",
@@ -3182,6 +3128,33 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 19
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -3463,15 +3436,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -3479,15 +3443,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -3568,15 +3523,6 @@
 "ecart": 4
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -3626,6 +3572,24 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -3775,6 +3739,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 18
+},
+{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -3806,15 +3779,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
 },
 {
 "id": "4",
@@ -3887,15 +3851,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -4018,15 +3973,6 @@
 "ecart": 9
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -4094,6 +4040,24 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -4224,24 +4188,6 @@
 "date": "2027-05-21",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 11
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
-},
 {
 "id": "18a",
 "nom": "Grand schefflera",
@@ -4417,6 +4363,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 19
+},
+{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -4477,15 +4432,6 @@
 "ecart": 4
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -4537,6 +4483,24 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -4560,15 +4524,6 @@
 "date": "2027-06-02",
 "saison": "ete",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -4658,15 +4613,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -4906,6 +4852,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 12
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -4980,8 +4935,8 @@
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 9
 },
 {
 "id": "4",
@@ -5029,15 +4984,6 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -5070,8 +5016,8 @@
 "court": "Ficus longifolia",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 9
 },
 {
 "id": "18a",
@@ -5362,15 +5308,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -5452,15 +5389,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -5501,6 +5429,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 9
 },
 {
 "id": "4",
@@ -5582,6 +5519,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 9
 },
 {
 "id": "18b",
@@ -5685,8 +5631,8 @@
 "court": "Ficus elastica",
 "besoin": "sec",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
 },
 {
 "id": "12",
@@ -5776,15 +5722,6 @@
 "ecart": 5
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -5857,15 +5794,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -5907,6 +5835,15 @@
 "date": "2027-06-25",
 "saison": "ete",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -5987,6 +5924,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -6154,15 +6100,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -6235,15 +6172,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -6293,6 +6221,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
 },
 {
 "id": "4",
@@ -6349,15 +6286,6 @@
 "ecart": 2
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 11
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -6383,6 +6311,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -6472,6 +6409,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -6539,15 +6485,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 5
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
 },
 {
 "id": "4",
@@ -6622,15 +6559,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -6681,6 +6609,15 @@
 "date": "2027-07-09",
 "saison": "ete",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -6770,6 +6707,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -6937,15 +6883,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -6991,15 +6928,6 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -7025,15 +6953,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
 },
 {
 "id": "18a",
@@ -7076,6 +6995,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
 },
 {
 "id": "4",
@@ -7157,6 +7085,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -7255,6 +7192,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -7331,15 +7277,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 5
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
 },
 {
 "id": "4",
@@ -7423,15 +7360,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -7473,6 +7401,15 @@
 "date": "2027-07-23",
 "saison": "ete",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -7553,6 +7490,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -7642,15 +7588,6 @@
 "ecart": 3
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -7719,15 +7656,6 @@
 "date": "2027-07-28",
 "saison": "ete",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -7801,15 +7729,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -7868,6 +7787,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
 },
 {
 "id": "4",
@@ -7949,6 +7877,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -8038,6 +7975,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -8116,15 +8062,6 @@
 "ecart": 5
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -8197,15 +8134,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -8256,6 +8184,15 @@
 "date": "2027-08-06",
 "saison": "ete",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -8311,15 +8248,6 @@
 "ecart": 2
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 11
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -8345,6 +8273,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -8503,15 +8440,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -8584,15 +8512,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -8633,6 +8552,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
 },
 {
 "id": "4",
@@ -8723,6 +8651,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -8821,6 +8758,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -8908,15 +8854,6 @@
 "ecart": 5
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -8962,15 +8899,6 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -8996,15 +8924,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
 },
 {
 "id": "18a",
@@ -9048,6 +8967,15 @@
 "date": "2027-08-20",
 "saison": "ete",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -9128,6 +9056,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -9286,15 +9223,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -9376,15 +9304,6 @@
 "ecart": 2
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 7
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -9434,6 +9353,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 4
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 7
 },
 {
 "id": "4",
@@ -9515,6 +9443,15 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 2
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 7
 },
 {
 "id": "18b",
@@ -9609,8 +9546,8 @@
 "court": "Ficus elastica",
 "besoin": "sec",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 12
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 14
 },
 {
 "id": "12",
@@ -9796,15 +9733,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -9812,15 +9740,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -9961,6 +9880,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -9968,6 +9896,15 @@
 "pluie": false,
 "regle": "si la moitié haute du pot est sèche",
 "ecart": 16
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "19",
@@ -10117,15 +10054,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 16
-},
-{
 "id": "21",
 "nom": "Ceropegia (ancien)",
 "court": "Ceropegia ancien",
@@ -10148,15 +10076,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 11
 },
 {
 "id": "4",
@@ -10204,6 +10123,15 @@
 "ecart": 4
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 18
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -10229,15 +10157,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 4
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
 },
 {
 "id": "18a",
@@ -10429,6 +10348,24 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -10558,24 +10495,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -10661,15 +10580,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 9
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 16
 },
 {
 "id": "12",
@@ -10819,6 +10729,15 @@
 "ecart": 5
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 19
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -10879,6 +10798,24 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -10893,15 +10830,6 @@
 "date": "2027-10-11",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 12
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -10991,15 +10919,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 12
 },
 {
 "id": "18a",
@@ -11120,15 +11039,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 4
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
 },
 {
 "id": "12",
@@ -11343,8 +11253,8 @@
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 11
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 14
 },
 {
 "id": "17",
@@ -11352,8 +11262,8 @@
 "court": "Ficus longifolia",
 "besoin": "surface",
 "pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 14
 },
 {
 "id": "18a",
@@ -11441,6 +11351,15 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 5
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 19
 },
 {
 "id": "12",
@@ -11555,15 +11474,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 9
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
 },
 {
 "id": "12",
@@ -11722,15 +11632,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 17
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -11756,15 +11657,6 @@
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
 "ecart": 10
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 17
 },
 {
 "id": "18a",
@@ -11904,6 +11796,24 @@
 "date": "2027-11-15",
 "saison": "hiver",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 24
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 24
+},
 {
 "id": "21",
 "nom": "Ceropegia (ancien)",
@@ -12057,8 +11967,8 @@
 "court": "Ficus elastica",
 "besoin": "sec",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 24
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 28
 }
 ]
 },
@@ -12074,15 +11984,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 17
 },
 {
 "id": "4",
@@ -12182,15 +12083,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 17
 },
 {
 "id": "18a",
@@ -12369,6 +12261,30 @@
 ]
 },
 {
+"date": "2027-12-06",
+"saison": "hiver",
+"plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 21
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 21
+}
+]
+},
+{
 "date": "2027-12-09",
 "saison": "hiver",
 "plantes": [
@@ -12514,24 +12430,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 18
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 18
-},
-{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -12619,15 +12517,6 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 24
-},
-{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -12678,6 +12567,15 @@
 "date": "2027-12-20",
 "saison": "hiver",
 "plantes": [
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche, peu d'eau, près du tronc",
+"ecart": 28
+},
 {
 "id": "14",
 "nom": "Pothos",
@@ -12851,6 +12749,24 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 39
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
+"ecart": 21
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, peu d'eau, près du tronc, puis vider la soucoupe",
+"ecart": 21
 }
 ]
 },
@@ -12866,15 +12782,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 17
 },
 {
 "id": "4",
@@ -12947,15 +12854,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 17
 },
 {
 "id": "18a",
