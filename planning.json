@@ -281,6 +281,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 17
 }
 ]
 },
@@ -386,15 +395,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 11
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
 }
 ]
 },
@@ -716,6 +716,15 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 18
 }
 ]
 },
@@ -899,15 +908,6 @@
 "pluie": false,
 "regle": "si tout est sec et les feuilles souples",
 "ecart": 14
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
 },
 {
 "id": "25",
@@ -1097,6 +1097,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 17
 }
 ]
 },
@@ -1385,15 +1394,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 11
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
 }
 ]
 },
@@ -1588,6 +1588,15 @@
 "ecart": 14
 },
 {
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 18
+},
+{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -1775,15 +1784,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -1939,6 +1939,15 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si tout est sec et les feuilles souples",
+"ecart": 11
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
 "ecart": 11
 }
 ]
@@ -2252,15 +2261,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -2384,6 +2384,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -2737,7 +2746,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
+"ecart": 12
 }
 ]
 },
@@ -3106,6 +3115,15 @@
 "ecart": 11
 },
 {
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 11
+},
+{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -3164,15 +3182,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -3470,6 +3479,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -3599,15 +3617,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -3887,6 +3896,15 @@
 "pluie": false,
 "regle": "si tout est sec et les feuilles souples",
 "ecart": 12
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -4067,15 +4085,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -4204,6 +4213,15 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si tout est sec et les feuilles souples",
+"ecart": 11
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
 "ecart": 11
 }
 ]
@@ -4508,15 +4526,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -4649,6 +4658,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 },
 {
 "id": "25",
@@ -5047,15 +5065,6 @@
 "ecart": 5
 },
 {
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
-},
-{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -5177,6 +5186,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 9
 }
 ]
 },
@@ -5563,7 +5581,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
+"ecart": 7
 }
 ]
 },
@@ -5951,6 +5969,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -6083,15 +6110,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 3
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 10
 }
 ]
 },
@@ -6347,6 +6365,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -6586,15 +6613,6 @@
 "ecart": 5
 },
 {
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
-},
-{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -6743,6 +6761,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -7129,7 +7156,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
+"ecart": 7
 }
 ]
 },
@@ -7517,6 +7544,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -7640,15 +7676,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 3
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 10
 }
 ]
 },
@@ -7913,6 +7940,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -8161,15 +8197,6 @@
 "ecart": 5
 },
 {
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
-},
-{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -8309,6 +8336,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -8695,7 +8731,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 9
+"ecart": 7
 }
 ]
 },
@@ -9083,6 +9119,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -9206,15 +9251,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 3
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 10
 }
 ]
 },
@@ -9479,6 +9515,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 4
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 7
 }
 ]
 },
@@ -9767,15 +9812,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -9863,6 +9899,15 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 5
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -10225,7 +10270,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
+"ecart": 12
 }
 ]
 },
@@ -10636,6 +10681,15 @@
 "ecart": 16
 },
 {
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 11
+},
+{
 "id": "25",
 "nom": "Jardinière suspendue",
 "court": "Jardinière suspendue",
@@ -10667,15 +10721,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -10979,6 +11024,15 @@
 "pluie": false,
 "regle": "si la moitié haute du pot est sèche",
 "ecart": 16
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -11117,15 +11171,6 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 14
 }
 ]
 },
@@ -11405,6 +11450,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 12
 }
 ]
 },
@@ -11675,15 +11729,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 10
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
 }
 ]
 },
@@ -11780,6 +11825,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 17
 },
 {
 "id": "25",
@@ -12142,7 +12196,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
+"ecart": 18
 }
 ]
 },
@@ -12560,6 +12614,15 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+},
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 17
 }
 ]
 },
@@ -12593,15 +12656,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 11
-},
-{
-"id": "24",
-"nom": "Hoya",
-"court": "Hoya",
-"besoin": "sec",
-"pluie": false,
-"regle": "si le pot est sec presque jusqu'en bas",
-"ecart": 21
 }
 ]
 },

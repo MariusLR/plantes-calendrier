@@ -37,7 +37,7 @@
   {"id":"21","besoin":"sec","court":"Ceropegia ancien","nom":"Ceropegia (ancien)","espece":"Ceropegia woodii","piece":"Chambre","hiver":[21,28],"mi_saison":[14,18],"ete":[10,14],"canicule":[7,10],"regle":"si tout est sec et les feuilles souples"},
   {"id":"22","besoin":"sec","court":"Ceropegia jeune","nom":"Ceropegia (jeune)","espece":"Ceropegia woodii","piece":"Table du salon","hiver":[12,16],"mi_saison":[10,12],"ete":[7,10],"canicule":[5,7],"regle":"si tout est sec et les feuilles souples"},
   {"id":"23","besoin":"surface","court":"Callisia","nom":"Callisia","espece":"Callisia repens","piece":"Table du salon","hiver":[7,10],"mi_saison":[5,7],"ete":[3,4],"canicule":[2,2],"regle":"si 1-2 cm sont secs, vider le cache-pot après 15-20 min"},
-  {"id":"24","besoin":"sec","court":"Hoya","nom":"Hoya","espece":"Hoya pubicalyx (probable)","piece":"Chambre","hiver":[18,21],"mi_saison":[12,14],"ete":[8,10],"canicule":[6,7],"regle":"si le pot est sec presque jusqu'en bas"},
+  {"id":"24","besoin":"sec","court":"Hoya","nom":"Hoya","espece":"Hoya pubicalyx (probable)","piece":"Fenêtre est","hiver":[15,19],"mi_saison":[10,13],"ete":[7,9],"canicule":[5,6],"regle":"si le pot est sec presque jusqu'en bas"},
   {"id":"25","besoin":"surface","court":"Jardinière suspendue","nom":"Jardinière suspendue","espece":"Hedera helix, Tradescantia zebrina, Hoya","piece":"Cuisine et mezzanine","hiver":[12,16],"mi_saison":[8,10],"ete":[6,7],"canicule":[4,5],"alterne":["un demi-verre chacun pour le lierre et le tradescantia, rien pour le hoya","un demi-verre chacun pour le lierre et le tradescantia, un peu pour le hoya"],"regle":"pas de trou au fond : petites quantités"}
  ],
  "rappels": [
