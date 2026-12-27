@@ -4,6 +4,15 @@
 "saison": "hiver",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -91,15 +100,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 10
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -133,13 +133,13 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "6",
@@ -205,15 +205,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -246,15 +237,6 @@
 "date": "2027-01-07",
 "saison": "hiver",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -292,15 +274,6 @@
 "ecart": 17
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 17
-},
-{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -315,6 +288,15 @@
 "date": "2027-01-11",
 "saison": "hiver",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
 {
 "id": "6",
 "nom": "Sarracénia pot rouge",
@@ -341,15 +323,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
 },
 {
 "id": "12",
@@ -412,13 +385,13 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
 "pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
+"regle": "si 2-3 cm sont secs",
+"ecart": 18
 },
 {
 "id": "4",
@@ -448,6 +421,15 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 18
+},
+{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -463,13 +445,13 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "6",
@@ -553,15 +535,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -604,15 +577,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -640,6 +604,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 25
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -663,6 +636,15 @@
 "date": "2027-01-25",
 "saison": "hiver",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
 {
 "id": "6",
 "nom": "Sarracénia pot rouge",
@@ -734,15 +716,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 7
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 18
 }
 ]
 },
@@ -750,15 +723,6 @@
 "date": "2027-01-28",
 "saison": "hiver",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -811,13 +775,22 @@
 "ecart": 42
 },
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 14
+"ecart": 18
 },
 {
 "id": "6",
@@ -854,15 +827,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 14
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
 },
 {
 "id": "12",
@@ -907,7 +871,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
+"ecart": 18
 },
 {
 "id": "18b",
@@ -961,15 +925,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -1011,6 +966,15 @@
 "date": "2027-02-08",
 "saison": "hiver",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
 {
 "id": "6",
 "nom": "Sarracénia pot rouge",
@@ -1081,15 +1045,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -1135,15 +1090,6 @@
 "ecart": 10
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 17
-},
-{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -1159,13 +1105,13 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "6",
@@ -1202,6 +1148,15 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 14
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 25
 },
 {
 "id": "12",
@@ -1249,15 +1204,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -1300,13 +1246,13 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
 "pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
+"regle": "si 2-3 cm sont secs",
+"ecart": 17
 },
 {
 "id": "4",
@@ -1336,6 +1282,15 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 17
+},
+{
 "id": "23",
 "nom": "Callisia",
 "court": "Callisia",
@@ -1350,6 +1305,15 @@
 "date": "2027-02-22",
 "saison": "hiver",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
 {
 "id": "6",
 "nom": "Sarracénia pot rouge",
@@ -1376,15 +1340,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
 },
 {
 "id": "12",
@@ -1447,15 +1402,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -1507,13 +1453,22 @@
 "ecart": 28
 },
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 14
+"ecart": 11
 },
 {
 "id": "4",
@@ -1612,7 +1567,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
+"ecart": 11
 },
 {
 "id": "18a",
@@ -1640,15 +1595,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 18
 },
 {
 "id": "22",
@@ -1684,6 +1630,15 @@
 "ecart": 6
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 16
+},
+{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -1716,15 +1671,6 @@
 "date": "2027-03-05",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 8
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -1813,13 +1759,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "13",
@@ -1854,15 +1800,6 @@
 "date": "2027-03-10",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -1954,15 +1891,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -1996,13 +1924,22 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
 "pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
+"regle": "si 2-3 cm sont secs",
+"ecart": 11
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 11
 },
 {
 "id": "18a",
@@ -2011,15 +1948,6 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 11
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 11
 },
 {
@@ -2037,6 +1965,15 @@
 "date": "2027-03-15",
 "saison": "mi_saison",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -2167,24 +2104,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -2239,6 +2158,15 @@
 "ecart": 9
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 16
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -2275,15 +2203,6 @@
 "ecart": 4
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -2317,13 +2236,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "13",
@@ -2358,6 +2277,15 @@
 "date": "2027-03-24",
 "saison": "mi_saison",
 "plantes": [
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -2440,6 +2368,15 @@
 "ecart": 5
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -2456,15 +2393,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 5
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 12
 },
 {
 "id": "22",
@@ -2498,15 +2426,6 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 25
-},
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
 }
 ]
 },
@@ -2515,13 +2434,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 10
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "4",
@@ -2612,15 +2531,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 10
 },
 {
 "id": "18b",
@@ -2680,15 +2590,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -2734,6 +2635,15 @@
 "ecart": 4
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -2776,13 +2686,22 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
 },
 {
 "id": "14",
@@ -2792,6 +2711,15 @@
 "pluie": false,
 "regle": "si la moitié haute du pot est sèche",
 "ecart": 17
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
 },
 {
 "id": "18a",
@@ -2810,15 +2738,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 12
 },
 {
 "id": "21",
@@ -2853,15 +2772,6 @@
 "date": "2027-04-07",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -2953,15 +2863,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -2991,7 +2892,7 @@
 ]
 },
 {
-"date": "2027-04-09",
+"date": "2027-04-12",
 "saison": "mi_saison",
 "plantes": [
 {
@@ -3002,13 +2903,7 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-}
-]
 },
-{
-"date": "2027-04-12",
-"saison": "mi_saison",
-"plantes": [
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -3130,22 +3025,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 9
+"ecart": 11
 },
 {
 "id": "4",
@@ -3202,6 +3088,15 @@
 "ecart": 9
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -3235,7 +3130,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
+"ecart": 11
 },
 {
 "id": "18a",
@@ -3254,15 +3149,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 4
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 11
 },
 {
 "id": "22",
@@ -3289,13 +3175,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "19",
@@ -3450,7 +3336,7 @@
 ]
 },
 {
-"date": "2027-04-23",
+"date": "2027-04-26",
 "saison": "mi_saison",
 "plantes": [
 {
@@ -3461,21 +3347,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-}
-]
-},
-{
-"date": "2027-04-26",
-"saison": "mi_saison",
-"plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 10
 },
 {
 "id": "4",
@@ -3559,15 +3430,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 10
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -3601,6 +3463,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
+},
+{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -3610,21 +3481,21 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 12
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 12
 },
 {
@@ -3651,15 +3522,6 @@
 "date": "2027-04-30",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -3704,6 +3566,15 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 4
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
 },
 {
 "id": "12",
@@ -3748,13 +3619,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "19",
@@ -3780,15 +3651,6 @@
 "date": "2027-05-05",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -3880,15 +3742,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -3922,15 +3775,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -3954,6 +3798,24 @@
 "date": "2027-05-10",
 "saison": "mi_saison",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -4027,6 +3889,15 @@
 "ecart": 5
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -4052,15 +3923,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 12
 },
 {
 "id": "22",
@@ -4102,24 +3964,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -4174,6 +4018,15 @@
 "ecart": 9
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -4199,15 +4052,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 4
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
 },
 {
 "id": "18b",
@@ -4243,13 +4087,13 @@
 "ecart": 26
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "19",
@@ -4381,13 +4225,22 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
 "pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
+"regle": "si 2-3 cm sont secs",
+"ecart": 11
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 11
 },
 {
 "id": "18a",
@@ -4396,15 +4249,6 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 11
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 11
 },
 {
@@ -4423,13 +4267,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 10
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "4",
@@ -4522,15 +4366,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 10
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -4597,15 +4432,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -4651,6 +4477,15 @@
 "ecart": 4
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -4693,13 +4528,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "19",
@@ -4726,22 +4561,13 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 9
+"ecart": 12
 },
 {
 "id": "4",
@@ -4840,7 +4666,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
+"ecart": 12
 },
 {
 "id": "18a",
@@ -4859,15 +4685,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 5
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 12
 },
 {
 "id": "22",
@@ -4910,6 +4727,15 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 18
+},
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
 },
 {
 "id": "4",
@@ -5026,15 +4852,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -5149,6 +4966,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
@@ -5209,7 +5035,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
+"ecart": 12
 },
 {
 "id": "12",
@@ -5298,15 +5124,6 @@
 "date": "2027-06-11",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -5398,15 +5215,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -5430,6 +5238,15 @@
 "date": "2027-06-14",
 "saison": "ete",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -5544,15 +5361,6 @@
 "date": "2027-06-16",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -5686,6 +5494,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -5738,15 +5555,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 2
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
 },
 {
 "id": "12",
@@ -5818,15 +5626,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -5881,6 +5680,15 @@
 "ecart": 3
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 12
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -5915,15 +5723,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 3
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 10
 },
 {
 "id": "21",
@@ -5966,6 +5765,15 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 19
+},
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
 },
 {
 "id": "3",
@@ -6100,15 +5908,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -6214,6 +6013,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -6266,15 +6074,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 3
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 10
 },
 {
 "id": "12",
@@ -6354,15 +6153,6 @@
 "date": "2027-06-30",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -6472,15 +6262,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -6504,6 +6285,15 @@
 "date": "2027-07-02",
 "saison": "ete",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -6557,6 +6347,15 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 2
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 11
 },
 {
 "id": "12",
@@ -6618,15 +6417,6 @@
 "date": "2027-07-05",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -6742,6 +6532,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
@@ -6794,15 +6593,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
 },
 {
 "id": "12",
@@ -6891,15 +6681,6 @@
 "date": "2027-07-09",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -7000,15 +6781,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -7040,6 +6812,15 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 19
+},
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
 },
 {
 "id": "4",
@@ -7156,15 +6937,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
@@ -7217,6 +6989,15 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 7
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 12
 },
 {
 "id": "12",
@@ -7288,6 +7069,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -7340,15 +7130,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 2
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
 },
 {
 "id": "12",
@@ -7420,15 +7201,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -7519,15 +7291,6 @@
 "ecart": 3
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 10
-},
-{
 "id": "21",
 "nom": "Ceropegia (ancien)",
 "court": "Ceropegia ancien",
@@ -7560,6 +7323,15 @@
 "date": "2027-07-21",
 "saison": "ete",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -7702,15 +7474,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -7816,6 +7579,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -7876,7 +7648,7 @@
 "besoin": "sec",
 "pluie": false,
 "regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 10
+"ecart": 12
 },
 {
 "id": "12",
@@ -7947,15 +7719,6 @@
 "date": "2027-07-28",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -8065,15 +7828,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -8105,6 +7859,15 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 18
+},
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
 },
 {
 "id": "4",
@@ -8220,15 +7983,6 @@
 "date": "2027-08-02",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -8353,6 +8107,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
@@ -8405,15 +8168,6 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
 },
 {
 "id": "12",
@@ -8503,15 +8257,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -8566,6 +8311,15 @@
 "ecart": 2
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 11
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -8602,15 +8356,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -8634,6 +8379,15 @@
 "date": "2027-08-09",
 "saison": "ete",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -8748,15 +8502,6 @@
 "date": "2027-08-11",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -8881,6 +8626,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -8933,15 +8687,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 2
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 9
 },
 {
 "id": "12",
@@ -9022,15 +8767,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -9121,15 +8857,6 @@
 "ecart": 3
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 10
-},
-{
 "id": "21",
 "nom": "Ceropegia (ancien)",
 "court": "Ceropegia ancien",
@@ -9170,6 +8897,15 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 19
+},
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
 },
 {
 "id": "3",
@@ -9224,6 +8960,15 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, puis vider la soucoupe",
 "ecart": 7
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 12
 },
 {
 "id": "12",
@@ -9303,15 +9048,6 @@
 "date": "2027-08-20",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 4
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -9418,6 +9154,15 @@
 "saison": "ete",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 5
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -9470,15 +9215,6 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 3
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 10
 },
 {
 "id": "12",
@@ -9549,15 +9285,6 @@
 "date": "2027-08-25",
 "saison": "ete",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
 {
 "id": "3",
 "nom": "Ficus benjamina",
@@ -9676,15 +9403,6 @@
 "ecart": 2
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 9
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -9708,6 +9426,15 @@
 "date": "2027-08-27",
 "saison": "ete",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 4
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -9823,15 +9550,6 @@
 "saison": "ete",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 5
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -9884,6 +9602,15 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 3
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 12
 },
 {
 "id": "12",
@@ -9946,13 +9673,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "4",
@@ -10036,15 +9763,6 @@
 "ecart": 4
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -10078,13 +9796,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
 "pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
 },
 {
 "id": "7",
@@ -10096,13 +9814,13 @@
 "ecart": 7
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
 },
 {
 "id": "18a",
@@ -10111,15 +9829,6 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 12
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 12
 },
 {
@@ -10243,6 +9952,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -10274,24 +9992,6 @@
 "pluie": false,
 "regle": "si le terreau est sec en profondeur",
 "ecart": 26
-},
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 10
 },
 {
 "id": "4",
@@ -10382,15 +10082,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 5
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 10
 },
 {
 "id": "18b",
@@ -10426,6 +10117,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 16
+},
+{
 "id": "21",
 "nom": "Ceropegia (ancien)",
 "court": "Ceropegia ancien",
@@ -10440,6 +10140,24 @@
 "date": "2027-09-17",
 "saison": "mi_saison",
 "plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 11
+},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -10513,6 +10231,15 @@
 "ecart": 4
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 11
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -10540,15 +10267,6 @@
 "ecart": 7
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 11
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -10564,15 +10282,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -10580,15 +10289,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
 },
 {
 "id": "23",
@@ -10614,15 +10314,6 @@
 "date": "2027-09-22",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -10705,15 +10396,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -10738,6 +10420,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -10752,15 +10443,6 @@
 "date": "2027-09-27",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -10876,21 +10558,30 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 12
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 12
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 12
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 12
 },
 {
@@ -10909,13 +10600,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "4",
@@ -10972,6 +10663,15 @@
 "ecart": 9
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 16
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -10997,15 +10697,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 4
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
 },
 {
 "id": "18b",
@@ -11050,15 +10741,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -11066,15 +10748,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
 },
 {
 "id": "23",
@@ -11197,6 +10870,15 @@
 "ecart": 25
 },
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "19",
 "nom": "Alocasia",
 "court": "Alocasia",
@@ -11212,22 +10894,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "3",
 "nom": "Ficus benjamina",
 "court": "Ficus benjamina",
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 10
+"ecart": 12
 },
 {
 "id": "4",
@@ -11326,7 +10999,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 10
+"ecart": 12
 },
 {
 "id": "18a",
@@ -11345,15 +11018,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 5
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 12
 },
 {
 "id": "22",
@@ -11404,6 +11068,15 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -11447,6 +11120,15 @@
 "pluie": true,
 "regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
 "ecart": 4
+},
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
 },
 {
 "id": "12",
@@ -11500,15 +11182,6 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -11516,15 +11189,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 14
 },
 {
 "id": "21",
@@ -11559,15 +11223,6 @@
 "date": "2027-10-20",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -11650,15 +11305,6 @@
 "ecart": 5
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -11683,6 +11329,33 @@
 "saison": "mi_saison",
 "plantes": [
 {
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 11
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 11
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -11701,15 +11374,6 @@
 "ecart": 7
 },
 {
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 11
-},
-{
 "id": "22",
 "nom": "Ceropegia (jeune)",
 "court": "Ceropegia jeune",
@@ -11724,15 +11388,6 @@
 "date": "2027-10-25",
 "saison": "mi_saison",
 "plantes": [
-{
-"id": "2",
-"nom": "Caféier",
-"court": "Caféier",
-"besoin": "humide",
-"pluie": false,
-"regle": "dès que 1-2 cm sont secs",
-"ecart": 7
-},
 {
 "id": "4",
 "nom": "Sarracénia pot gris",
@@ -11839,13 +11494,13 @@
 "saison": "mi_saison",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
 "pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 9
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
 },
 {
 "id": "4",
@@ -11902,6 +11557,15 @@
 "ecart": 9
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 14
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -11936,15 +11600,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 4
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 9
 },
 {
 "id": "18b",
@@ -11986,7 +11641,7 @@
 "besoin": "humide",
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
-"ecart": 10
+"ecart": 6
 },
 {
 "id": "7",
@@ -12067,6 +11722,15 @@
 "saison": "hiver",
 "plantes": [
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 17
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -12094,13 +11758,13 @@
 "ecart": 10
 },
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
 "pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 17
 },
 {
 "id": "18a",
@@ -12119,15 +11783,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 10
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 17
 },
 {
 "id": "24",
@@ -12152,15 +11807,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 13
 },
 {
 "id": "7",
@@ -12224,15 +11870,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 13
 },
 {
 "id": "18b",
@@ -12411,6 +12048,21 @@
 ]
 },
 {
+"date": "2027-11-22",
+"saison": "hiver",
+"plantes": [
+{
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 24
+}
+]
+},
+{
 "date": "2027-11-25",
 "saison": "hiver",
 "plantes": [
@@ -12430,7 +12082,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 14
+"ecart": 17
 },
 {
 "id": "4",
@@ -12538,7 +12190,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
+"ecart": 17
 },
 {
 "id": "18a",
@@ -12557,15 +12209,6 @@
 "pluie": false,
 "regle": "un petit verre à son pied, sans tremper le bac",
 "ecart": 7
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 17
 },
 {
 "id": "23",
@@ -12591,15 +12234,6 @@
 "date": "2027-11-29",
 "saison": "hiver",
 "plantes": [
-{
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
-},
 {
 "id": "19",
 "nom": "Alocasia",
@@ -12748,15 +12382,6 @@
 "ecart": 7
 },
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -12847,15 +12472,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -12898,21 +12514,30 @@
 "saison": "hiver",
 "plantes": [
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 18
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 18
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
 "besoin": "surface",
 "pluie": false,
 "regle": "tout le bac, si 4-5 cm sont secs",
-"ecart": 18
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
 "ecart": 18
 },
 {
@@ -12994,6 +12619,15 @@
 "ecart": 7
 },
 {
+"id": "11",
+"nom": "Ficus elastica",
+"court": "Ficus elastica",
+"besoin": "sec",
+"pluie": false,
+"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
+"ecart": 24
+},
+{
 "id": "12",
 "nom": "Basilic",
 "court": "Basilic",
@@ -13045,15 +12679,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "11",
-"nom": "Ficus elastica",
-"court": "Ficus elastica",
-"besoin": "sec",
-"pluie": false,
-"regle": "si la moitié haute du pot est sèche (attention, il craint l'excès)",
-"ecart": 21
-},
-{
 "id": "14",
 "nom": "Pothos",
 "court": "Pothos",
@@ -13094,15 +12719,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 14
 },
 {
 "id": "4",
@@ -13195,15 +12811,6 @@
 "ecart": 7
 },
 {
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 14
-},
-{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -13259,6 +12866,15 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
+},
+{
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 17
 },
 {
 "id": "4",
@@ -13333,6 +12949,15 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 17
+},
+{
 "id": "18a",
 "nom": "Grand schefflera",
 "court": "Schefflera",
@@ -13358,15 +12983,6 @@
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider le cache-pot",
 "ecart": 10
-},
-{
-"id": "20",
-"nom": "Collier de perles",
-"court": "Collier de perles",
-"besoin": "sec",
-"pluie": false,
-"regle": "très peu, si tout est sec et les perles un peu fripées",
-"ecart": 17
 },
 {
 "id": "22",
