@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-12-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20261228T100000Z
 DTEND:20261228T103000Z
 SUMMARY:Caféier\, Boutures\, Capillaire\, Mimosa\, Basilic
@@ -36,8 +36,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20261228T103000Z
 DTEND:20261228T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -67,8 +67,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20261231T100000Z
 DTEND:20261231T103000Z
 SUMMARY:Alocasia\, Callisia
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20261231T103000Z
 DTEND:20261231T110000Z
 SUMMARY:Bloody Mary
@@ -109,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270104T100000Z
 DTEND:20270104T103000Z
 SUMMARY:Caféier\, Boutures\, Capillaire\, Mimosa
@@ -134,8 +134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270104T103000Z
 DTEND:20270104T110000Z
 SUMMARY:Monstera\, Basilic\, Jardinière suspendue\, Ceropegia jeune
@@ -159,8 +159,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270104T110000Z
 DTEND:20270104T113000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -185,8 +185,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270107T100000Z
 DTEND:20270107T103000Z
 SUMMARY:Schefflera\, Callisia
@@ -207,8 +207,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270107T103000Z
 DTEND:20270107T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -232,56 +232,60 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270111T100000Z
 DTEND:20270111T103000Z
-SUMMARY:Caféier\, Boutures\, Capillaire
+SUMMARY:Caféier\, Boutures\, Capillaire\, Mimosa
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  t regarde de nouveau au prochain passage.\n\nCaféier\nDès que 1-2 cm s
  ont secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-2\n\n
  Boutures de schefflera (×2)\nChanger l'eau \; en pot quand les racines 
  font 3-5 cm\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-13
  \n\nCapillaire\nDès que la surface sèche\, puis vider le cache-pot\nht
- tps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-16
+ tps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-16\n\nMimosa sens
+ itif\nUn petit verre à son pied\, sans tremper le bac\nhttps://claude.a
+ i/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-18b
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-11-2-6-8-9-12-13-16-18b-19-24
+ 027-01-11-2-3-6-8-9-12-13-16-17-18b-19-24
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Caféier\, Boutures\, Capillaire
+DESCRIPTION:Caféier\, Boutures\, Capillaire\, Mimosa
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270111T103000Z
 DTEND:20270111T110000Z
-SUMMARY:Mimosa\, Basilic\, Alocasia\, Hoya
+SUMMARY:Ficus benjamina\, Basilic\, Ficus longifolia\, Alocasia\, Hoya
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nMimosa sensitif\nUn petit v
- erre à son pied\, sans tremper le bac\nhttps://claude.ai/artifact/7oXcr
- FnbVRVvqdnutSZyN3#plante-18b\n\nBasilic\nUn peu d'eau\, si 2 cm sont sec
- s\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-12\n\nAlocas
- ia\nSi 2-3 cm sont secs\, puis vider le cache-pot\nhttps://claude.ai/art
- ifact/7oXcrFnbVRVvqdnutSZyN3#plante-19\n\nHoya\nSi le pot est sec presqu
- e jusqu'en bas\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante
- -24
+ t regarde de nouveau au prochain passage.\n\nFicus benjamina\nSi 2-3 cm 
+ sont secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\
+ nBasilic\nUn peu d'eau\, si 2 cm sont secs\nhttps://claude.ai/artifact/7
+ oXcrFnbVRVvqdnutSZyN3#plante-12\n\nFicus longifolia\nSi 2-3 cm sont secs
+ \, puis vider la soucoupe\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutS
+ ZyN3#plante-17\n\nAlocasia\nSi 2-3 cm sont secs\, puis vider le cache-po
+ t\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-19\n\nHoya\n
+ Si le pot est sec presque jusqu'en bas\nhttps://claude.ai/artifact/7oXcr
+ FnbVRVvqdnutSZyN3#plante-24
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-11-2-6-8-9-12-13-16-18b-19-24
+ 027-01-11-2-3-6-8-9-12-13-16-17-18b-19-24
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Mimosa\, Basilic\, Alocasia\, Hoya
+DESCRIPTION:Ficus benjamina\, Basilic\, Ficus longifolia\, Alocasia\, Hoy
+ a
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270111T110000Z
 DTEND:20270111T113000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -295,7 +299,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  l'évier\, égoutter 20-30 min\nhttps://claude.ai/artifact/7oXcrFnbVRVvq
  dnutSZyN3#plante-9
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-11-2-6-8-9-12-13-16-18b-19-24
+ 027-01-11-2-3-6-8-9-12-13-16-17-18b-19-24
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -306,31 +310,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270114T100000Z
 DTEND:20270114T103000Z
-SUMMARY:Ficus benjamina\, Ficus longifolia\, Callisia
+SUMMARY:Callisia
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nFicus benjamina\nSi 2-3 cm 
- sont secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\
- nFicus longifolia\nSi 2-3 cm sont secs\, puis vider la soucoupe\nhttps:/
- /claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-17\n\nCallisia\nSi 1-2
-  cm sont secs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/a
- rtifact/7oXcrFnbVRVvqdnutSZyN3#plante-23
+ t regarde de nouveau au prochain passage.\n\nCallisia\nSi 1-2 cm sont se
+ cs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/artifact/7oX
+ crFnbVRVvqdnutSZyN3#plante-23
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-14-3-4-5-7-17-23
+ 027-01-14-4-5-7-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ficus benjamina\, Ficus longifolia\, Callisia
+DESCRIPTION:Callisia
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270114T103000Z
 DTEND:20270114T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -344,7 +345,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  'Bloody Mary'\nPar le dessus\, puis vider l'eau écoulée\nhttps://claud
  e.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-7
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-14-3-4-5-7-17-23
+ 027-01-14-4-5-7-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -354,8 +355,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270118T100000Z
 DTEND:20270118T103000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym
@@ -378,8 +379,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270118T103000Z
 DTEND:20270118T110000Z
 SUMMARY:Capillaire\, Mimosa\, Monstera\, Basilic
@@ -403,8 +404,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270118T110000Z
 DTEND:20270118T113000Z
 SUMMARY:Jardinière suspendue\, Pothos\, Ceropegia ancien\, Ceropegia jeu
@@ -430,8 +431,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270118T113000Z
 DTEND:20270118T120000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -456,8 +457,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270121T100000Z
 DTEND:20270121T103000Z
 SUMMARY:Alocasia\, Callisia\, Ficus elastica
@@ -480,8 +481,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270121T103000Z
 DTEND:20270121T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -505,8 +506,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270125T100000Z
 DTEND:20270125T103000Z
 SUMMARY:Caféier\, Boutures\, Capillaire
@@ -528,8 +529,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270125T103000Z
 DTEND:20270125T110000Z
 SUMMARY:Mimosa\, Basilic\, Schefflera
@@ -551,8 +552,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270125T110000Z
 DTEND:20270125T113000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -577,28 +578,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270128T100000Z
 DTEND:20270128T103000Z
-SUMMARY:Callisia
+SUMMARY:Ficus benjamina\, Ficus longifolia\, Callisia
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nCallisia\nSi 1-2 cm sont se
- cs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/artifact/7oX
- crFnbVRVvqdnutSZyN3#plante-23
+ t regarde de nouveau au prochain passage.\n\nFicus benjamina\nSi 2-3 cm 
+ sont secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\
+ nFicus longifolia\nSi 2-3 cm sont secs\, puis vider la soucoupe\nhttps:/
+ /claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-17\n\nCallisia\nSi 1-2
+  cm sont secs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/a
+ rtifact/7oXcrFnbVRVvqdnutSZyN3#plante-23
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-28-4-5-7-23
+ 027-01-28-3-4-5-7-17-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Callisia
+DESCRIPTION:Ficus benjamina\, Ficus longifolia\, Callisia
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270128T103000Z
 DTEND:20270128T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -612,7 +616,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  'Bloody Mary'\nPar le dessus\, puis vider l'eau écoulée\nhttps://claud
  e.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-7
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-01-28-4-5-7-23
+ 027-01-28-3-4-5-7-17-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -622,8 +626,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270201T100000Z
 DTEND:20270201T103000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym\, Capillaire
@@ -637,7 +641,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  nte-15\n\nCapillaire\nDès que la surface sèche\, puis vider le cache-p
  ot\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-16
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-01-1-2-3-6-8-9-10-12-13-15-16-17-18b-19-22-24-25
+ 027-02-01-1-2-6-8-9-10-12-13-15-16-18b-19-22-24-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -647,64 +651,58 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270201T103000Z
 DTEND:20270201T110000Z
-SUMMARY:Mimosa\, Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
+SUMMARY:Mimosa\, Monstera\, Basilic\, Alocasia
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  t regarde de nouveau au prochain passage.\n\nMimosa sensitif\nUn petit v
  erre à son pied\, sans tremper le bac\nhttps://claude.ai/artifact/7oXcr
- FnbVRVvqdnutSZyN3#plante-18b\n\nFicus benjamina\nSi 2-3 cm sont secs\nht
- tps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\nMonstera\nSi
-  4-5 cm sont secs\, puis vider la soucoupe\nhttps://claude.ai/artifact/7
- oXcrFnbVRVvqdnutSZyN3#plante-10\n\nBasilic\nUn peu d'eau\, si 2 cm sont 
- secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-12\n\nFic
- us longifolia\nSi 2-3 cm sont secs\, puis vider la soucoupe\nhttps://cla
- ude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-17
+ FnbVRVvqdnutSZyN3#plante-18b\n\nMonstera\nSi 4-5 cm sont secs\, puis vid
+ er la soucoupe\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante
+ -10\n\nBasilic\nUn peu d'eau\, si 2 cm sont secs\nhttps://claude.ai/arti
+ fact/7oXcrFnbVRVvqdnutSZyN3#plante-12\n\nAlocasia\nSi 2-3 cm sont secs\,
+  puis vider le cache-pot\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZ
+ yN3#plante-19
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-01-1-2-3-6-8-9-10-12-13-15-16-17-18b-19-22-24-25
+ 027-02-01-1-2-6-8-9-10-12-13-15-16-18b-19-22-24-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Mimosa\, Ficus benjamina\, Monstera\, Basilic\, Ficus longifo
- lia
+DESCRIPTION:Mimosa\, Monstera\, Basilic\, Alocasia
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270201T110000Z
 DTEND:20270201T113000Z
-SUMMARY:Alocasia\, Jardinière suspendue\, Beaucarnéa\, Ceropegia jeune\
- , Hoya
+SUMMARY:Jardinière suspendue\, Beaucarnéa\, Ceropegia jeune\, Hoya
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nAlocasia\nSi 2-3 cm sont se
- cs\, puis vider le cache-pot\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdn
- utSZyN3#plante-19\n\nJardinière suspendue\nUn demi-verre chacun pour le
-  lierre et le tradescantia\, rien pour le hoya\nhttps://claude.ai/artifa
- ct/7oXcrFnbVRVvqdnutSZyN3#plante-25\n\nBeaucarnéa\nSi le terreau est se
- c en profondeur\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plant
- e-1\n\nCeropegia (jeune)\nSi tout est sec et les feuilles souples\nhttps
- ://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-22\n\nHoya\nSi le po
- t est sec presque jusqu'en bas\nhttps://claude.ai/artifact/7oXcrFnbVRVvq
- dnutSZyN3#plante-24
+ t regarde de nouveau au prochain passage.\n\nJardinière suspendue\nUn d
+ emi-verre chacun pour le lierre et le tradescantia\, rien pour le hoya\n
+ https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-25\n\nBeaucarn
+ éa\nSi le terreau est sec en profondeur\nhttps://claude.ai/artifact/7oX
+ crFnbVRVvqdnutSZyN3#plante-1\n\nCeropegia (jeune)\nSi tout est sec et le
+ s feuilles souples\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#pl
+ ante-22\n\nHoya\nSi le pot est sec presque jusqu'en bas\nhttps://claude.
+ ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-24
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-01-1-2-3-6-8-9-10-12-13-15-16-17-18b-19-22-24-25
+ 027-02-01-1-2-6-8-9-10-12-13-15-16-18b-19-22-24-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Alocasia\, Jardinière suspendue\, Beaucarnéa\, Ceropegia je
- une\, Hoya
+DESCRIPTION:Jardinière suspendue\, Beaucarnéa\, Ceropegia jeune\, Hoya
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270201T113000Z
 DTEND:20270201T120000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -718,7 +716,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  l'évier\, égoutter 20-30 min\nhttps://claude.ai/artifact/7oXcrFnbVRVvq
  dnutSZyN3#plante-9
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-01-1-2-3-6-8-9-10-12-13-15-16-17-18b-19-22-24-25
+ 027-02-01-1-2-6-8-9-10-12-13-15-16-18b-19-22-24-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -729,8 +727,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270204T100000Z
 DTEND:20270204T103000Z
 SUMMARY:Callisia
@@ -749,8 +747,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270204T103000Z
 DTEND:20270204T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -774,8 +772,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270208T100000Z
 DTEND:20270208T103000Z
 SUMMARY:Caféier\, Boutures\, Capillaire\, Mimosa\, Basilic
@@ -801,8 +799,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270208T103000Z
 DTEND:20270208T110000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -827,8 +825,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270211T100000Z
 DTEND:20270211T103000Z
 SUMMARY:Schefflera\, Alocasia\, Callisia
@@ -850,8 +848,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270211T103000Z
 DTEND:20270211T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -875,8 +873,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270215T100000Z
 DTEND:20270215T103000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym\, Capillaire
@@ -890,7 +888,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  nte-15\n\nCapillaire\nDès que la surface sèche\, puis vider le cache-p
  ot\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-16
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-15-2-6-8-9-10-11-12-13-14-15-16-18b-21-22-25
+ 027-02-15-2-3-6-8-9-10-11-12-13-14-15-16-17-18b-21-22-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -900,58 +898,64 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270215T103000Z
 DTEND:20270215T110000Z
-SUMMARY:Mimosa\, Monstera\, Basilic\, Jardinière suspendue
+SUMMARY:Mimosa\, Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  t regarde de nouveau au prochain passage.\n\nMimosa sensitif\nUn petit v
  erre à son pied\, sans tremper le bac\nhttps://claude.ai/artifact/7oXcr
- FnbVRVvqdnutSZyN3#plante-18b\n\nMonstera\nSi 4-5 cm sont secs\, puis vid
- er la soucoupe\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante
- -10\n\nBasilic\nUn peu d'eau\, si 2 cm sont secs\nhttps://claude.ai/arti
- fact/7oXcrFnbVRVvqdnutSZyN3#plante-12\n\nJardinière suspendue\nUn demi-
- verre chacun pour le lierre et le tradescantia\, un peu pour le hoya\nht
- tps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-25
+ FnbVRVvqdnutSZyN3#plante-18b\n\nFicus benjamina\nSi 2-3 cm sont secs\nht
+ tps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\nMonstera\nSi
+  4-5 cm sont secs\, puis vider la soucoupe\nhttps://claude.ai/artifact/7
+ oXcrFnbVRVvqdnutSZyN3#plante-10\n\nBasilic\nUn peu d'eau\, si 2 cm sont 
+ secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-12\n\nFic
+ us longifolia\nSi 2-3 cm sont secs\, puis vider la soucoupe\nhttps://cla
+ ude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-17
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-15-2-6-8-9-10-11-12-13-14-15-16-18b-21-22-25
+ 027-02-15-2-3-6-8-9-10-11-12-13-14-15-16-17-18b-21-22-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Mimosa\, Monstera\, Basilic\, Jardinière suspendue
+DESCRIPTION:Mimosa\, Ficus benjamina\, Monstera\, Basilic\, Ficus longifo
+ lia
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270215T110000Z
 DTEND:20270215T113000Z
-SUMMARY:Ficus elastica\, Pothos\, Ceropegia ancien\, Ceropegia jeune
+SUMMARY:Jardinière suspendue\, Ficus elastica\, Pothos\, Ceropegia ancie
+ n\, Ceropegia jeune
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nFicus elastica\nSi la moiti
- é haute du pot est sèche (attention\, il craint l'excès)\nhttps://cla
- ude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-11\n\nPothos\nSi la moiti
- é haute du pot est sèche\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnut
- SZyN3#plante-14\n\nCeropegia (ancien)\nSi tout est sec et les feuilles s
- ouples\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-21\n\nC
- eropegia (jeune)\nSi tout est sec et les feuilles souples\nhttps://claud
- e.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-22
+ t regarde de nouveau au prochain passage.\n\nJardinière suspendue\nUn d
+ emi-verre chacun pour le lierre et le tradescantia\, un peu pour le hoya
+ \nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-25\n\nFicus e
+ lastica\nSi la moitié haute du pot est sèche (attention\, il craint l'
+ excès)\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-11\n\n
+ Pothos\nSi la moitié haute du pot est sèche\nhttps://claude.ai/artifac
+ t/7oXcrFnbVRVvqdnutSZyN3#plante-14\n\nCeropegia (ancien)\nSi tout est se
+ c et les feuilles souples\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutS
+ ZyN3#plante-21\n\nCeropegia (jeune)\nSi tout est sec et les feuilles sou
+ ples\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-22
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-15-2-6-8-9-10-11-12-13-14-15-16-18b-21-22-25
+ 027-02-15-2-3-6-8-9-10-11-12-13-14-15-16-17-18b-21-22-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ficus elastica\, Pothos\, Ceropegia ancien\, Ceropegia jeune
+DESCRIPTION:Jardinière suspendue\, Ficus elastica\, Pothos\, Ceropegia a
+ ncien\, Ceropegia jeune
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270215T113000Z
 DTEND:20270215T120000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -965,7 +969,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  l'évier\, égoutter 20-30 min\nhttps://claude.ai/artifact/7oXcrFnbVRVvq
  dnutSZyN3#plante-9
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-15-2-6-8-9-10-11-12-13-14-15-16-18b-21-22-25
+ 027-02-15-2-3-6-8-9-10-11-12-13-14-15-16-17-18b-21-22-25
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -976,31 +980,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270218T100000Z
 DTEND:20270218T103000Z
-SUMMARY:Ficus benjamina\, Ficus longifolia\, Callisia
+SUMMARY:Callisia
 DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
- t regarde de nouveau au prochain passage.\n\nFicus benjamina\nSi 2-3 cm 
- sont secs\nhttps://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-3\n\
- nFicus longifolia\nSi 2-3 cm sont secs\, puis vider la soucoupe\nhttps:/
- /claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-17\n\nCallisia\nSi 1-2
-  cm sont secs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/a
- rtifact/7oXcrFnbVRVvqdnutSZyN3#plante-23
+ t regarde de nouveau au prochain passage.\n\nCallisia\nSi 1-2 cm sont se
+ cs\, vider le cache-pot après 15-20 min\nhttps://claude.ai/artifact/7oX
+ crFnbVRVvqdnutSZyN3#plante-23
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-18-3-4-5-7-17-23
+ 027-02-18-4-5-7-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ficus benjamina\, Ficus longifolia\, Callisia
+DESCRIPTION:Callisia
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270218T103000Z
 DTEND:20270218T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -1014,7 +1015,7 @@ DESCRIPTION:Vérifie la terre avant d'arroser. Encore humide ? Laisse\, e
  'Bloody Mary'\nPar le dessus\, puis vider l'eau écoulée\nhttps://claud
  e.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#plante-7
 URL;VALUE=URI:https://claude.ai/artifact/7oXcrFnbVRVvqdnutSZyN3#passage-2
- 027-02-18-3-4-5-7-17-23
+ 027-02-18-4-5-7-23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1024,8 +1025,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270222T100000Z
 DTEND:20270222T103000Z
 SUMMARY:Caféier\, Boutures\, Capillaire
@@ -1047,8 +1048,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270222T103000Z
 DTEND:20270222T110000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia\, Hoya
@@ -1072,8 +1073,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270222T110000Z
 DTEND:20270222T113000Z
 SUMMARY:Sarracénia pot rouge\, Népenthès terre cuite\, Grand népenth
@@ -1098,8 +1099,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270225T100000Z
 DTEND:20270225T103000Z
 SUMMARY:Callisia
@@ -1118,8 +1119,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270225T103000Z
 DTEND:20270225T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Bloody Mary
@@ -1143,8 +1144,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270301T100000Z
 DTEND:20270301T103000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym\, Capillaire
@@ -1169,8 +1170,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270301T103000Z
 DTEND:20270301T110000Z
 SUMMARY:Mimosa\, Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -1196,8 +1197,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270301T110000Z
 DTEND:20270301T113000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Beaucarnéa\, Cer
@@ -1225,8 +1226,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270301T113000Z
 DTEND:20270301T120000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1254,8 +1255,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270303T100000Z
 DTEND:20270303T103000Z
 SUMMARY:Callisia\, Ficus elastica\, Pothos\, Ceropegia ancien
@@ -1279,8 +1280,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270303T103000Z
 DTEND:20270303T110000Z
 SUMMARY:Bloody Mary
@@ -1299,8 +1300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270305T100000Z
 DTEND:20270305T103000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic
@@ -1324,8 +1325,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270305T103000Z
 DTEND:20270305T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1353,8 +1354,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270308T100000Z
 DTEND:20270308T103000Z
 SUMMARY:Caféier\, Boutures\, Alocasia\, Hoya
@@ -1378,8 +1379,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270310T100000Z
 DTEND:20270310T103000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -1402,8 +1403,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270310T103000Z
 DTEND:20270310T110000Z
 SUMMARY:Monstera\, Basilic\, Callisia\, Jardinière suspendue
@@ -1427,8 +1428,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270310T110000Z
 DTEND:20270310T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1452,8 +1453,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270310T113000Z
 DTEND:20270310T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -1476,8 +1477,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270312T100000Z
 DTEND:20270312T103000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Ceropegia jeune
@@ -1502,8 +1503,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270315T100000Z
 DTEND:20270315T103000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym
@@ -1526,8 +1527,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270315T103000Z
 DTEND:20270315T110000Z
 SUMMARY:Capillaire\, Mimosa\, Basilic\, Alocasia
@@ -1551,8 +1552,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270315T110000Z
 DTEND:20270315T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1580,8 +1581,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270317T100000Z
 DTEND:20270317T103000Z
 SUMMARY:Callisia
@@ -1600,8 +1601,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270317T103000Z
 DTEND:20270317T110000Z
 SUMMARY:Bloody Mary
@@ -1620,8 +1621,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270319T100000Z
 DTEND:20270319T103000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Monstera
@@ -1646,8 +1647,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270319T103000Z
 DTEND:20270319T110000Z
 SUMMARY:Basilic\, Jardinière suspendue\, Ficus elastica\, Pothos\, Cerop
@@ -1675,8 +1676,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270319T110000Z
 DTEND:20270319T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1704,8 +1705,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270322T100000Z
 DTEND:20270322T103000Z
 SUMMARY:Caféier\, Boutures\, Alocasia\, Hoya
@@ -1729,8 +1730,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270324T100000Z
 DTEND:20270324T103000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina
@@ -1754,8 +1755,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270324T103000Z
 DTEND:20270324T110000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Callisia\, Ceropegia je
@@ -1782,8 +1783,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270324T110000Z
 DTEND:20270324T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1807,8 +1808,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270324T113000Z
 DTEND:20270324T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -1831,8 +1832,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270326T100000Z
 DTEND:20270326T103000Z
 SUMMARY:Beaucarnéa
@@ -1851,8 +1852,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270329T090000Z
 DTEND:20270329T093000Z
 SUMMARY:Caféier\, Boutures\, Menthes et thym\, Capillaire
@@ -1877,8 +1878,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270329T093000Z
 DTEND:20270329T100000Z
 SUMMARY:Mimosa\, Monstera\, Basilic\, Alocasia\, Jardinière suspendue
@@ -1905,8 +1906,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270329T100000Z
 DTEND:20270329T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -1934,8 +1935,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270331T090000Z
 DTEND:20270331T093000Z
 SUMMARY:Callisia
@@ -1954,8 +1955,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270331T093000Z
 DTEND:20270331T100000Z
 SUMMARY:Bloody Mary
@@ -1974,8 +1975,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270402T090000Z
 DTEND:20270402T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Ficus elastica
@@ -2002,8 +2003,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270402T093000Z
 DTEND:20270402T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2031,8 +2032,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270405T090000Z
 DTEND:20270405T093000Z
 SUMMARY:Caféier\, Ficus benjamina\, Ficus longifolia\, Schefflera
@@ -2055,8 +2056,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270405T093000Z
 DTEND:20270405T100000Z
 SUMMARY:Alocasia\, Pothos\, Ceropegia ancien\, Ceropegia jeune\, Hoya
@@ -2081,8 +2082,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270407T090000Z
 DTEND:20270407T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -2105,8 +2106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270407T093000Z
 DTEND:20270407T100000Z
 SUMMARY:Monstera\, Basilic\, Callisia\, Jardinière suspendue
@@ -2130,8 +2131,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270407T100000Z
 DTEND:20270407T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2155,8 +2156,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270407T103000Z
 DTEND:20270407T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -2179,8 +2180,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270412T090000Z
 DTEND:20270412T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire
@@ -2202,8 +2203,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270412T093000Z
 DTEND:20270412T100000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia
@@ -2225,8 +2226,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270412T100000Z
 DTEND:20270412T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2254,8 +2255,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270414T090000Z
 DTEND:20270414T093000Z
 SUMMARY:Callisia
@@ -2274,8 +2275,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270414T093000Z
 DTEND:20270414T100000Z
 SUMMARY:Bloody Mary
@@ -2294,8 +2295,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270416T090000Z
 DTEND:20270416T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -2318,8 +2319,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270416T093000Z
 DTEND:20270416T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -2342,8 +2343,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270416T100000Z
 DTEND:20270416T103000Z
 SUMMARY:Schefflera\, Jardinière suspendue\, Ficus elastica\, Ceropegia j
@@ -2370,8 +2371,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270416T103000Z
 DTEND:20270416T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2399,8 +2400,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270419T090000Z
 DTEND:20270419T093000Z
 SUMMARY:Caféier\, Alocasia\, Hoya
@@ -2422,8 +2423,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270421T090000Z
 DTEND:20270421T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic
@@ -2447,8 +2448,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270421T093000Z
 DTEND:20270421T100000Z
 SUMMARY:Callisia\, Beaucarnéa\, Pothos\, Ceropegia ancien
@@ -2472,8 +2473,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270421T100000Z
 DTEND:20270421T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2497,8 +2498,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270421T103000Z
 DTEND:20270421T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -2521,8 +2522,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270426T090000Z
 DTEND:20270426T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -2546,8 +2547,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270426T093000Z
 DTEND:20270426T100000Z
 SUMMARY:Monstera\, Basilic\, Alocasia\, Jardinière suspendue
@@ -2571,8 +2572,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270426T100000Z
 DTEND:20270426T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2600,8 +2601,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270428T090000Z
 DTEND:20270428T093000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Callisia\, Cero
@@ -2628,8 +2629,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270428T093000Z
 DTEND:20270428T100000Z
 SUMMARY:Bloody Mary
@@ -2648,8 +2649,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270430T090000Z
 DTEND:20270430T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Ficus elastica
@@ -2676,8 +2677,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270430T093000Z
 DTEND:20270430T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2705,8 +2706,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270503T090000Z
 DTEND:20270503T093000Z
 SUMMARY:Caféier\, Alocasia\, Hoya
@@ -2728,8 +2729,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270505T090000Z
 DTEND:20270505T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -2752,8 +2753,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270505T093000Z
 DTEND:20270505T100000Z
 SUMMARY:Monstera\, Basilic\, Callisia\, Jardinière suspendue
@@ -2777,8 +2778,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270505T100000Z
 DTEND:20270505T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2802,8 +2803,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270505T103000Z
 DTEND:20270505T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -2826,8 +2827,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270507T090000Z
 DTEND:20270507T093000Z
 SUMMARY:Pothos\, Ceropegia ancien
@@ -2847,8 +2848,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270510T090000Z
 DTEND:20270510T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamin
@@ -2876,8 +2877,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270510T093000Z
 DTEND:20270510T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Alocasia\, Ceropegia je
@@ -2904,8 +2905,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270510T100000Z
 DTEND:20270510T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -2933,8 +2934,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270512T090000Z
 DTEND:20270512T093000Z
 SUMMARY:Callisia
@@ -2953,8 +2954,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270512T093000Z
 DTEND:20270512T100000Z
 SUMMARY:Bloody Mary
@@ -2973,8 +2974,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270514T090000Z
 DTEND:20270514T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -2997,8 +2998,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270514T093000Z
 DTEND:20270514T100000Z
 SUMMARY:Monstera\, Basilic\, Jardinière suspendue\, Ficus elastica
@@ -3022,8 +3023,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270514T100000Z
 DTEND:20270514T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3051,8 +3052,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-17-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270517T090000Z
 DTEND:20270517T093000Z
 SUMMARY:Caféier\, Alocasia\, Beaucarnéa\, Hoya
@@ -3075,8 +3076,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270519T090000Z
 DTEND:20270519T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Callisia
@@ -3102,8 +3103,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270519T093000Z
 DTEND:20270519T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3127,8 +3128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270519T100000Z
 DTEND:20270519T103000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3151,8 +3152,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270521T090000Z
 DTEND:20270521T093000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Ceropegia jeune
@@ -3177,8 +3178,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270524T090000Z
 DTEND:20270524T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa\, Monstera
@@ -3204,8 +3205,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270524T093000Z
 DTEND:20270524T100000Z
 SUMMARY:Basilic\, Alocasia\, Jardinière suspendue\, Pothos\, Ceropegia a
@@ -3233,8 +3234,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270524T100000Z
 DTEND:20270524T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3262,8 +3263,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270526T090000Z
 DTEND:20270526T093000Z
 SUMMARY:Callisia
@@ -3282,8 +3283,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270526T093000Z
 DTEND:20270526T100000Z
 SUMMARY:Bloody Mary
@@ -3302,8 +3303,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270528T090000Z
 DTEND:20270528T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Ficus elastica
@@ -3330,8 +3331,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270528T093000Z
 DTEND:20270528T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3359,8 +3360,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-31-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270531T090000Z
 DTEND:20270531T093000Z
 SUMMARY:Caféier\, Alocasia\, Hoya
@@ -3382,8 +3383,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270602T090000Z
 DTEND:20270602T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -3406,8 +3407,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270602T093000Z
 DTEND:20270602T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -3430,8 +3431,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270602T100000Z
 DTEND:20270602T103000Z
 SUMMARY:Schefflera\, Callisia\, Jardinière suspendue\, Ceropegia jeune
@@ -3456,8 +3457,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270602T103000Z
 DTEND:20270602T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3481,8 +3482,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270602T110000Z
 DTEND:20270602T113000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3505,8 +3506,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270604T090000Z
 DTEND:20270604T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -3530,8 +3531,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270604T093000Z
 DTEND:20270604T100000Z
 SUMMARY:Basilic\, Alocasia\, Beaucarnéa\, Pothos
@@ -3554,8 +3555,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270604T100000Z
 DTEND:20270604T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3579,8 +3580,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270604T103000Z
 DTEND:20270604T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3603,8 +3604,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270607T090000Z
 DTEND:20270607T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -3627,8 +3628,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270607T093000Z
 DTEND:20270607T100000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia ancien
@@ -3650,8 +3651,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270607T100000Z
 DTEND:20270607T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3675,8 +3676,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270607T103000Z
 DTEND:20270607T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3699,8 +3700,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270609T090000Z
 DTEND:20270609T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -3724,8 +3725,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270609T093000Z
 DTEND:20270609T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -3748,8 +3749,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270609T100000Z
 DTEND:20270609T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Ficus elastica\, 
@@ -3777,8 +3778,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270609T103000Z
 DTEND:20270609T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3805,8 +3806,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270611T090000Z
 DTEND:20270611T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -3829,8 +3830,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270611T093000Z
 DTEND:20270611T100000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia jeune
@@ -3852,8 +3853,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270611T100000Z
 DTEND:20270611T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3877,8 +3878,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270611T103000Z
 DTEND:20270611T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3901,8 +3902,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270614T090000Z
 DTEND:20270614T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire
@@ -3924,8 +3925,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270614T093000Z
 DTEND:20270614T100000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia\, Callisia
@@ -3949,8 +3950,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270614T100000Z
 DTEND:20270614T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -3974,8 +3975,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270614T103000Z
 DTEND:20270614T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -3998,8 +3999,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270616T090000Z
 DTEND:20270616T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina\, Monster
@@ -4027,8 +4028,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270616T093000Z
 DTEND:20270616T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Jardinière suspendue\,
@@ -4055,8 +4056,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270616T100000Z
 DTEND:20270616T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4083,8 +4084,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270618T090000Z
 DTEND:20270618T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -4108,8 +4109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270618T093000Z
 DTEND:20270618T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Hoya
@@ -4132,8 +4133,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270618T100000Z
 DTEND:20270618T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4157,8 +4158,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270618T103000Z
 DTEND:20270618T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4181,8 +4182,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270621T090000Z
 DTEND:20270621T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic
@@ -4206,8 +4207,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270621T093000Z
 DTEND:20270621T100000Z
 SUMMARY:Callisia\, Ficus elastica\, Ceropegia ancien\, Ceropegia jeune
@@ -4232,8 +4233,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270621T100000Z
 DTEND:20270621T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4257,8 +4258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270621T103000Z
 DTEND:20270621T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4281,8 +4282,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270623T090000Z
 DTEND:20270623T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -4306,8 +4307,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270623T093000Z
 DTEND:20270623T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -4330,8 +4331,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270623T100000Z
 DTEND:20270623T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Beaucarnéa
@@ -4355,8 +4356,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270623T103000Z
 DTEND:20270623T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4383,8 +4384,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270625T090000Z
 DTEND:20270625T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Callisia
@@ -4410,8 +4411,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270625T093000Z
 DTEND:20270625T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4435,8 +4436,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270625T100000Z
 DTEND:20270625T103000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4459,8 +4460,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270628T090000Z
 DTEND:20270628T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -4484,8 +4485,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270628T093000Z
 DTEND:20270628T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Pothos\, Hoya
@@ -4510,8 +4511,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270628T100000Z
 DTEND:20270628T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4535,8 +4536,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270628T103000Z
 DTEND:20270628T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4559,8 +4560,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270630T090000Z
 DTEND:20270630T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina\, Monster
@@ -4588,8 +4589,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270630T093000Z
 DTEND:20270630T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Jardinière suspendue\,
@@ -4617,8 +4618,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270630T100000Z
 DTEND:20270630T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4645,8 +4646,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270702T090000Z
 DTEND:20270702T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -4670,8 +4671,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270702T093000Z
 DTEND:20270702T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Ficus elastica
@@ -4695,8 +4696,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270702T100000Z
 DTEND:20270702T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4720,8 +4721,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270702T103000Z
 DTEND:20270702T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4744,8 +4745,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270705T090000Z
 DTEND:20270705T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -4768,8 +4769,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270705T093000Z
 DTEND:20270705T100000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia ancien
@@ -4791,8 +4792,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270705T100000Z
 DTEND:20270705T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4816,8 +4817,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270705T103000Z
 DTEND:20270705T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -4840,8 +4841,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270707T090000Z
 DTEND:20270707T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -4865,8 +4866,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270707T093000Z
 DTEND:20270707T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -4889,8 +4890,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270707T100000Z
 DTEND:20270707T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Hoya
@@ -4914,8 +4915,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270707T103000Z
 DTEND:20270707T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -4942,8 +4943,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270709T090000Z
 DTEND:20270709T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -4966,8 +4967,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270709T093000Z
 DTEND:20270709T100000Z
 SUMMARY:Basilic\, Callisia\, Pothos\, Ceropegia jeune
@@ -4990,8 +4991,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270709T100000Z
 DTEND:20270709T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5015,8 +5016,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270709T103000Z
 DTEND:20270709T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5039,8 +5040,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270712T090000Z
 DTEND:20270712T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -5064,8 +5065,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270712T093000Z
 DTEND:20270712T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Beaucarnéa
@@ -5088,8 +5089,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270712T100000Z
 DTEND:20270712T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5113,8 +5114,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270712T103000Z
 DTEND:20270712T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5137,8 +5138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270714T090000Z
 DTEND:20270714T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina\, Monster
@@ -5166,8 +5167,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270714T093000Z
 DTEND:20270714T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Jardinière suspendue\,
@@ -5195,8 +5196,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270714T100000Z
 DTEND:20270714T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5223,8 +5224,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270716T090000Z
 DTEND:20270716T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -5248,8 +5249,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270716T093000Z
 DTEND:20270716T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Hoya
@@ -5272,8 +5273,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270716T100000Z
 DTEND:20270716T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5297,8 +5298,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270716T103000Z
 DTEND:20270716T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5321,8 +5322,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270719T090000Z
 DTEND:20270719T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -5345,8 +5346,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270719T093000Z
 DTEND:20270719T100000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia ancien\, Ceropegia jeune
@@ -5370,8 +5371,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270719T100000Z
 DTEND:20270719T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5395,8 +5396,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270719T103000Z
 DTEND:20270719T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5419,8 +5420,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270721T090000Z
 DTEND:20270721T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -5444,8 +5445,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270721T093000Z
 DTEND:20270721T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -5468,8 +5469,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270721T100000Z
 DTEND:20270721T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Pothos
@@ -5493,8 +5494,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270721T103000Z
 DTEND:20270721T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5521,8 +5522,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270723T090000Z
 DTEND:20270723T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Callisia
@@ -5548,8 +5549,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270723T093000Z
 DTEND:20270723T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5573,8 +5574,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270723T100000Z
 DTEND:20270723T103000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5597,8 +5598,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270726T090000Z
 DTEND:20270726T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -5622,8 +5623,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270726T093000Z
 DTEND:20270726T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Ficus elastica\, Hoya
@@ -5648,8 +5649,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270726T100000Z
 DTEND:20270726T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5673,8 +5674,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270726T103000Z
 DTEND:20270726T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5697,8 +5698,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270728T090000Z
 DTEND:20270728T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina\, Monster
@@ -5726,8 +5727,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270728T093000Z
 DTEND:20270728T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Jardinière suspendue\,
@@ -5755,8 +5756,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270728T100000Z
 DTEND:20270728T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5783,8 +5784,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270730T090000Z
 DTEND:20270730T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -5808,8 +5809,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270730T093000Z
 DTEND:20270730T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Beaucarnéa
@@ -5832,8 +5833,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270730T100000Z
 DTEND:20270730T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5857,8 +5858,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270730T103000Z
 DTEND:20270730T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5881,8 +5882,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270802T090000Z
 DTEND:20270802T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -5905,8 +5906,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270802T093000Z
 DTEND:20270802T100000Z
 SUMMARY:Basilic\, Callisia\, Pothos\, Ceropegia ancien
@@ -5929,8 +5930,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270802T100000Z
 DTEND:20270802T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -5954,8 +5955,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270802T103000Z
 DTEND:20270802T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -5978,8 +5979,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270804T090000Z
 DTEND:20270804T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -6003,8 +6004,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270804T093000Z
 DTEND:20270804T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -6027,8 +6028,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270804T100000Z
 DTEND:20270804T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Hoya
@@ -6052,8 +6053,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270804T103000Z
 DTEND:20270804T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6080,8 +6081,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270806T090000Z
 DTEND:20270806T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -6104,8 +6105,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270806T093000Z
 DTEND:20270806T100000Z
 SUMMARY:Basilic\, Callisia\, Ficus elastica\, Ceropegia jeune
@@ -6129,8 +6130,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270806T100000Z
 DTEND:20270806T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6154,8 +6155,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270806T103000Z
 DTEND:20270806T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6178,8 +6179,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270809T090000Z
 DTEND:20270809T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire
@@ -6201,8 +6202,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270809T093000Z
 DTEND:20270809T100000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia\, Callisia
@@ -6226,8 +6227,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270809T100000Z
 DTEND:20270809T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6251,8 +6252,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270809T103000Z
 DTEND:20270809T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6275,8 +6276,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270811T090000Z
 DTEND:20270811T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamina
@@ -6300,8 +6301,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270811T093000Z
 DTEND:20270811T100000Z
 SUMMARY:Monstera\, Basilic\, Ficus longifolia\, Schefflera\, Jardinière 
@@ -6329,8 +6330,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270811T100000Z
 DTEND:20270811T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6357,8 +6358,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270813T090000Z
 DTEND:20270813T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -6382,8 +6383,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270813T093000Z
 DTEND:20270813T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Pothos\, Hoya
@@ -6408,8 +6409,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270813T100000Z
 DTEND:20270813T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6433,8 +6434,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270813T103000Z
 DTEND:20270813T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6457,8 +6458,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270816T090000Z
 DTEND:20270816T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -6481,8 +6482,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270816T093000Z
 DTEND:20270816T100000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia ancien\, Ceropegia jeune
@@ -6506,8 +6507,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270816T100000Z
 DTEND:20270816T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6531,8 +6532,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270816T103000Z
 DTEND:20270816T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6555,8 +6556,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270818T090000Z
 DTEND:20270818T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -6580,8 +6581,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270818T093000Z
 DTEND:20270818T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -6604,8 +6605,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270818T100000Z
 DTEND:20270818T103000Z
 SUMMARY:Schefflera\, Alocasia\, Jardinière suspendue\, Beaucarnéa\, Fic
@@ -6633,8 +6634,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270818T103000Z
 DTEND:20270818T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6661,8 +6662,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270820T090000Z
 DTEND:20270820T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Callisia
@@ -6688,8 +6689,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270820T093000Z
 DTEND:20270820T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6713,8 +6714,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270820T100000Z
 DTEND:20270820T103000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6737,8 +6738,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270823T090000Z
 DTEND:20270823T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -6762,8 +6763,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270823T093000Z
 DTEND:20270823T100000Z
 SUMMARY:Basilic\, Alocasia\, Callisia\, Hoya
@@ -6786,8 +6787,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270823T100000Z
 DTEND:20270823T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6811,8 +6812,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270823T103000Z
 DTEND:20270823T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -6835,8 +6836,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270825T090000Z
 DTEND:20270825T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -6859,8 +6860,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270825T093000Z
 DTEND:20270825T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -6883,8 +6884,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270825T100000Z
 DTEND:20270825T103000Z
 SUMMARY:Schefflera\, Jardinière suspendue\, Pothos\, Ceropegia jeune
@@ -6908,8 +6909,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270825T103000Z
 DTEND:20270825T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -6936,8 +6937,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270827T090000Z
 DTEND:20270827T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire
@@ -6959,8 +6960,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270827T093000Z
 DTEND:20270827T100000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia\, Callisia
@@ -6984,8 +6985,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270827T100000Z
 DTEND:20270827T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7009,8 +7010,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270827T103000Z
 DTEND:20270827T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -7033,8 +7034,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270830T090000Z
 DTEND:20270830T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -7057,8 +7058,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270830T093000Z
 DTEND:20270830T100000Z
 SUMMARY:Basilic\, Callisia\, Ficus elastica\, Ceropegia ancien
@@ -7082,8 +7083,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270830T100000Z
 DTEND:20270830T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7107,8 +7108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270830T103000Z
 DTEND:20270830T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -7131,8 +7132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270903T090000Z
 DTEND:20270903T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -7156,8 +7157,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270903T093000Z
 DTEND:20270903T100000Z
 SUMMARY:Monstera\, Basilic\, Alocasia\, Jardinière suspendue
@@ -7181,8 +7182,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270903T100000Z
 DTEND:20270903T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7210,8 +7211,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-06-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270906T090000Z
 DTEND:20270906T093000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera
@@ -7233,8 +7234,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-06-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270906T093000Z
 DTEND:20270906T100000Z
 SUMMARY:Callisia\, Ceropegia jeune\, Hoya
@@ -7256,8 +7257,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-06-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270906T100000Z
 DTEND:20270906T103000Z
 SUMMARY:Bloody Mary
@@ -7276,8 +7277,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270908T090000Z
 DTEND:20270908T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic
@@ -7301,8 +7302,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270908T093000Z
 DTEND:20270908T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7330,8 +7331,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-10-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270910T090000Z
 DTEND:20270910T093000Z
 SUMMARY:Caféier\, Alocasia\, Pothos
@@ -7353,8 +7354,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270913T090000Z
 DTEND:20270913T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Monstera
@@ -7379,8 +7380,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270913T093000Z
 DTEND:20270913T100000Z
 SUMMARY:Basilic\, Callisia\, Jardinière suspendue\, Beaucarnéa
@@ -7404,8 +7405,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270913T100000Z
 DTEND:20270913T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7429,8 +7430,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270913T103000Z
 DTEND:20270913T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -7453,8 +7454,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-15-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270915T090000Z
 DTEND:20270915T093000Z
 SUMMARY:Ficus elastica\, Ceropegia ancien
@@ -7475,8 +7476,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270917T090000Z
 DTEND:20270917T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa\, Ficus benjamin
@@ -7504,8 +7505,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270917T093000Z
 DTEND:20270917T100000Z
 SUMMARY:Basilic\, Ficus longifolia\, Schefflera\, Alocasia\, Ceropegia je
@@ -7532,8 +7533,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270917T100000Z
 DTEND:20270917T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7561,8 +7562,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-20-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270920T090000Z
 DTEND:20270920T093000Z
 SUMMARY:Callisia\, Hoya
@@ -7582,8 +7583,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-20-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270920T093000Z
 DTEND:20270920T100000Z
 SUMMARY:Bloody Mary
@@ -7602,8 +7603,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270922T090000Z
 DTEND:20270922T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -7626,8 +7627,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270922T093000Z
 DTEND:20270922T100000Z
 SUMMARY:Monstera\, Basilic\, Jardinière suspendue
@@ -7649,8 +7650,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270922T100000Z
 DTEND:20270922T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7678,8 +7679,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-24-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270924T090000Z
 DTEND:20270924T093000Z
 SUMMARY:Caféier\, Alocasia
@@ -7699,8 +7700,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270927T090000Z
 DTEND:20270927T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -7723,8 +7724,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270927T093000Z
 DTEND:20270927T100000Z
 SUMMARY:Basilic\, Callisia\, Pothos
@@ -7746,8 +7747,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270927T100000Z
 DTEND:20270927T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7771,8 +7772,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270927T103000Z
 DTEND:20270927T110000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -7795,8 +7796,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-29-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20270929T090000Z
 DTEND:20270929T093000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Ceropegia jeune
@@ -7821,8 +7822,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-01-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271001T090000Z
 DTEND:20271001T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa\, Monstera
@@ -7848,8 +7849,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-01-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271001T093000Z
 DTEND:20271001T100000Z
 SUMMARY:Basilic\, Alocasia\, Jardinière suspendue\, Ficus elastica\, Cer
@@ -7877,8 +7878,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-01-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271001T100000Z
 DTEND:20271001T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -7906,8 +7907,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271004T090000Z
 DTEND:20271004T093000Z
 SUMMARY:Callisia\, Hoya
@@ -7927,8 +7928,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271004T093000Z
 DTEND:20271004T100000Z
 SUMMARY:Bloody Mary
@@ -7947,8 +7948,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-06-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271006T090000Z
 DTEND:20271006T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic
@@ -7972,8 +7973,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-06-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271006T093000Z
 DTEND:20271006T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8001,8 +8002,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-08-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271008T090000Z
 DTEND:20271008T093000Z
 SUMMARY:Caféier\, Alocasia\, Beaucarnéa
@@ -8024,8 +8025,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271011T090000Z
 DTEND:20271011T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -8048,8 +8049,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-11-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271011T093000Z
 DTEND:20271011T100000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -8072,8 +8073,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-11-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271011T100000Z
 DTEND:20271011T103000Z
 SUMMARY:Schefflera\, Callisia\, Jardinière suspendue\, Ceropegia jeune
@@ -8099,8 +8100,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271011T103000Z
 DTEND:20271011T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8124,8 +8125,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-11-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271011T110000Z
 DTEND:20271011T113000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -8148,8 +8149,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-13-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271013T090000Z
 DTEND:20271013T093000Z
 SUMMARY:Pothos
@@ -8168,8 +8169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-15-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271015T090000Z
 DTEND:20271015T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire
@@ -8191,8 +8192,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-15-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271015T093000Z
 DTEND:20271015T100000Z
 SUMMARY:Mimosa\, Basilic\, Alocasia\, Ficus elastica
@@ -8216,8 +8217,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-15-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271015T100000Z
 DTEND:20271015T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8245,8 +8246,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271018T090000Z
 DTEND:20271018T093000Z
 SUMMARY:Callisia\, Ceropegia ancien\, Hoya
@@ -8268,8 +8269,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271018T093000Z
 DTEND:20271018T100000Z
 SUMMARY:Bloody Mary
@@ -8288,8 +8289,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-20-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271020T090000Z
 DTEND:20271020T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa
@@ -8312,8 +8313,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-20-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271020T093000Z
 DTEND:20271020T100000Z
 SUMMARY:Monstera\, Basilic\, Jardinière suspendue
@@ -8335,8 +8336,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-20-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271020T100000Z
 DTEND:20271020T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8364,8 +8365,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-22-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271022T090000Z
 DTEND:20271022T093000Z
 SUMMARY:Caféier\, Ficus benjamina\, Ficus longifolia
@@ -8387,8 +8388,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-22-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271022T093000Z
 DTEND:20271022T100000Z
 SUMMARY:Schefflera\, Alocasia\, Ceropegia jeune
@@ -8410,8 +8411,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271025T090000Z
 DTEND:20271025T093000Z
 SUMMARY:Menthes et thym\, Capillaire\, Mimosa\, Basilic\, Callisia
@@ -8437,8 +8438,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271025T093000Z
 DTEND:20271025T100000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8462,8 +8463,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-25-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271025T100000Z
 DTEND:20271025T103000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -8486,8 +8487,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-29-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271029T090000Z
 DTEND:20271029T093000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa\, Monstera
@@ -8513,8 +8514,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-29-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271029T093000Z
 DTEND:20271029T100000Z
 SUMMARY:Basilic\, Alocasia\, Jardinière suspendue\, Ficus elastica\, Pot
@@ -8542,8 +8543,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-29-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271029T100000Z
 DTEND:20271029T103000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8571,8 +8572,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-04-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271104T100000Z
 DTEND:20271104T103000Z
 SUMMARY:Caféier\, Capillaire\, Mimosa
@@ -8594,8 +8595,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-04-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271104T103000Z
 DTEND:20271104T110000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia jeune
@@ -8617,8 +8618,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-04-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271104T110000Z
 DTEND:20271104T113000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -8641,8 +8642,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-08-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271108T100000Z
 DTEND:20271108T103000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Alocasia\, Hoya
@@ -8668,8 +8669,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-08-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271108T103000Z
 DTEND:20271108T110000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8696,8 +8697,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-11-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271111T100000Z
 DTEND:20271111T103000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -8721,8 +8722,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-11-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271111T103000Z
 DTEND:20271111T110000Z
 SUMMARY:Monstera\, Basilic\, Callisia\, Jardinière suspendue
@@ -8746,8 +8747,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-11-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271111T110000Z
 DTEND:20271111T113000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -8770,8 +8771,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-15-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271115T100000Z
 DTEND:20271115T103000Z
 SUMMARY:Ceropegia ancien
@@ -8790,8 +8791,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-18-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271118T100000Z
 DTEND:20271118T103000Z
 SUMMARY:Caféier\, Capillaire\, Mimosa\, Basilic
@@ -8815,8 +8816,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-18-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271118T103000Z
 DTEND:20271118T110000Z
 SUMMARY:Alocasia\, Callisia\, Beaucarnéa\, Ceropegia jeune
@@ -8840,8 +8841,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-18-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271118T110000Z
 DTEND:20271118T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -8868,8 +8869,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-18-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271118T113000Z
 DTEND:20271118T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -8892,8 +8893,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-22-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271122T100000Z
 DTEND:20271122T103000Z
 SUMMARY:Ficus elastica
@@ -8912,8 +8913,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-25-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271125T100000Z
 DTEND:20271125T103000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -8937,8 +8938,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-25-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271125T103000Z
 DTEND:20271125T110000Z
 SUMMARY:Ficus benjamina\, Monstera\, Basilic\, Ficus longifolia
@@ -8961,8 +8962,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-25-normal-2@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271125T110000Z
 DTEND:20271125T113000Z
 SUMMARY:Schefflera\, Callisia\, Jardinière suspendue\, Pothos
@@ -8986,8 +8987,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-25-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271125T113000Z
 DTEND:20271125T120000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9014,8 +9015,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-25-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271125T120000Z
 DTEND:20271125T123000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9038,8 +9039,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-29-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271129T100000Z
 DTEND:20271129T103000Z
 SUMMARY:Alocasia\, Hoya
@@ -9059,8 +9060,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-02-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271202T100000Z
 DTEND:20271202T103000Z
 SUMMARY:Caféier\, Capillaire\, Mimosa
@@ -9082,8 +9083,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-02-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271202T103000Z
 DTEND:20271202T110000Z
 SUMMARY:Basilic\, Callisia\, Ceropegia jeune
@@ -9105,8 +9106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-02-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271202T110000Z
 DTEND:20271202T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9133,8 +9134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-02-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271202T113000Z
 DTEND:20271202T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9157,8 +9158,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-09-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271209T100000Z
 DTEND:20271209T103000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -9182,8 +9183,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-09-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271209T103000Z
 DTEND:20271209T110000Z
 SUMMARY:Monstera\, Basilic\, Alocasia\, Callisia\, Jardinière suspendue
@@ -9210,8 +9211,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-09-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271209T110000Z
 DTEND:20271209T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9238,8 +9239,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-09-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271209T113000Z
 DTEND:20271209T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9262,8 +9263,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-13-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271213T100000Z
 DTEND:20271213T103000Z
 SUMMARY:Ficus benjamina\, Ficus longifolia\, Schefflera\, Ceropegia ancie
@@ -9289,8 +9290,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-16-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271216T100000Z
 DTEND:20271216T103000Z
 SUMMARY:Caféier\, Capillaire\, Mimosa
@@ -9312,8 +9313,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-16-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271216T103000Z
 DTEND:20271216T110000Z
 SUMMARY:Basilic\, Callisia\, Ficus elastica\, Ceropegia jeune
@@ -9337,8 +9338,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-16-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271216T110000Z
 DTEND:20271216T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9365,8 +9366,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-16-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271216T113000Z
 DTEND:20271216T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9389,8 +9390,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-20-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271220T100000Z
 DTEND:20271220T103000Z
 SUMMARY:Alocasia\, Pothos\, Hoya
@@ -9412,8 +9413,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-23-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271223T100000Z
 DTEND:20271223T103000Z
 SUMMARY:Caféier\, Menthes et thym\, Capillaire\, Mimosa
@@ -9437,8 +9438,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-23-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271223T103000Z
 DTEND:20271223T110000Z
 SUMMARY:Monstera\, Basilic\, Callisia\, Jardinière suspendue
@@ -9462,8 +9463,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-23-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271223T110000Z
 DTEND:20271223T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9490,8 +9491,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-23-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271223T113000Z
 DTEND:20271223T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9514,8 +9515,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-27-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271227T100000Z
 DTEND:20271227T103000Z
 SUMMARY:Beaucarnéa
@@ -9534,8 +9535,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-30-normal-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271230T100000Z
 DTEND:20271230T103000Z
 SUMMARY:Caféier\, Capillaire\, Mimosa\, Ficus benjamina\, Basilic
@@ -9560,8 +9561,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-30-normal-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271230T103000Z
 DTEND:20271230T110000Z
 SUMMARY:Ficus longifolia\, Schefflera\, Alocasia\, Callisia\, Ceropegia j
@@ -9589,8 +9590,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-30-pluie-0@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271230T110000Z
 DTEND:20271230T113000Z
 SUMMARY:Sarracénia pot gris\, Sarracénia pot vert\, Sarracénia pot rou
@@ -9617,8 +9618,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-30-pluie-1@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271230T113000Z
 DTEND:20271230T120000Z
 SUMMARY:Bloody Mary\, Népenthès terre cuite\, Grand népenthès
@@ -9641,8 +9642,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rappel-2026-12-23@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20261223T100000Z
 DTEND:20261223T103000Z
 SUMMARY:TEST : tes alertes plantes fonctionnent
@@ -9659,8 +9660,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rappel-2027-10-29@plantes-calendrier
-DTSTAMP:20261227T141234Z
-LAST-MODIFIED:20261227T141234Z
+DTSTAMP:20261227T141338Z
+LAST-MODIFIED:20261227T141338Z
 DTSTART:20271029T090000Z
 DTEND:20271029T093000Z
 SUMMARY:SORTIR le sarracénia au pot rouge

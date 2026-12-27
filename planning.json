@@ -298,6 +298,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 18
+},
+{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -352,6 +361,15 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 18
+},
+{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -385,15 +403,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 18
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -419,15 +428,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 18
 },
 {
 "id": "23",
@@ -724,6 +724,15 @@
 "saison": "hiver",
 "plantes": [
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 17
+},
+{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -749,6 +758,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 17
 },
 {
 "id": "23",
@@ -782,15 +800,6 @@
 "pluie": false,
 "regle": "dès que 1-2 cm sont secs",
 "ecart": 7
-},
-{
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 18
 },
 {
 "id": "6",
@@ -863,15 +872,6 @@
 "pluie": false,
 "regle": "dès que la surface sèche, puis vider le cache-pot",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 18
 },
 {
 "id": "18b",
@@ -1114,6 +1114,15 @@
 "ecart": 7
 },
 {
+"id": "3",
+"nom": "Ficus benjamina",
+"court": "Ficus benjamina",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs",
+"ecart": 18
+},
+{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -1204,6 +1213,15 @@
 "ecart": 7
 },
 {
+"id": "17",
+"nom": "Ficus longifolia",
+"court": "Ficus longifolia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
+"ecart": 18
+},
+{
 "id": "18b",
 "nom": "Mimosa sensitif",
 "court": "Mimosa",
@@ -1246,15 +1264,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "3",
-"nom": "Ficus benjamina",
-"court": "Ficus benjamina",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs",
-"ecart": 17
-},
-{
 "id": "4",
 "nom": "Sarracénia pot gris",
 "court": "Sarracénia pot gris",
@@ -1280,15 +1289,6 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
-},
-{
-"id": "17",
-"nom": "Ficus longifolia",
-"court": "Ficus longifolia",
-"besoin": "surface",
-"pluie": false,
-"regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 17
 },
 {
 "id": "23",
@@ -1468,7 +1468,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs",
-"ecart": 11
+"ecart": 14
 },
 {
 "id": "4",
@@ -1567,7 +1567,7 @@
 "besoin": "surface",
 "pluie": false,
 "regle": "si 2-3 cm sont secs, puis vider la soucoupe",
-"ecart": 11
+"ecart": 14
 },
 {
 "id": "18a",
