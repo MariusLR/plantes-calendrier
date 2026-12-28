@@ -142,6 +142,24 @@
 "ecart": 7
 },
 {
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 7
+},
+{
 "id": "6",
 "nom": "Sarracénia pot rouge",
 "court": "Sarracénia pot rouge",
@@ -238,24 +256,6 @@
 "saison": "hiver",
 "plantes": [
 {
-"id": "4",
-"nom": "Sarracénia pot gris",
-"court": "Sarracénia pot gris",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 10
-},
-{
-"id": "5",
-"nom": "Sarracénia pot vert (taillé)",
-"court": "Sarracénia pot vert",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 10
-},
-{
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
 "court": "Bloody Mary",
@@ -314,6 +314,24 @@
 "pluie": false,
 "regle": "si 4-5 cm sont secs, peu d'eau, près du tronc",
 "ecart": 21
+},
+{
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 7
 },
 {
 "id": "6",
@@ -402,24 +420,6 @@
 "date": "2027-01-14",
 "saison": "hiver",
 "plantes": [
-{
-"id": "4",
-"nom": "Sarracénia pot gris",
-"court": "Sarracénia pot gris",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 7
-},
-{
-"id": "5",
-"nom": "Sarracénia pot vert (taillé)",
-"court": "Sarracénia pot vert",
-"besoin": "pluie",
-"pluie": true,
-"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 7
-},
 {
 "id": "7",
 "nom": "Népenthès 'Bloody Mary'",
@@ -583,7 +583,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
-"ecart": 7
+"ecart": 10
 },
 {
 "id": "5",
@@ -592,7 +592,7 @@
 "besoin": "pluie",
 "pluie": true,
 "regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
-"ecart": 7
+"ecart": 10
 },
 {
 "id": "7",
