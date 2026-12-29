@@ -517,15 +517,6 @@
 "ecart": 28
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 28
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -602,6 +593,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 31
 },
 {
 "id": "19",
@@ -856,15 +856,6 @@
 "ecart": 7
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 14
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -950,6 +941,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 14
 },
 {
 "id": "23",
@@ -1186,15 +1186,6 @@
 "ecart": 28
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 14
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -1271,6 +1262,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 14
 },
 {
 "id": "23",
@@ -1540,7 +1540,7 @@
 "besoin": "humide",
 "pluie": false,
 "regle": "arroser les menthes aux extrémités, très peu le thym au milieu",
-"ecart": 14
+"ecart": 11
 },
 {
 "id": "16",
@@ -12953,6 +12953,21 @@
 "pluie": false,
 "regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
 "ecart": 7
+}
+]
+},
+{
+"date": "2028-01-03",
+"saison": "hiver",
+"plantes": [
+{
+"id": "24",
+"nom": "Hoya",
+"court": "Hoya",
+"besoin": "sec",
+"pluie": false,
+"regle": "si le pot est sec presque jusqu'en bas",
+"ecart": 18
 }
 ]
 }
