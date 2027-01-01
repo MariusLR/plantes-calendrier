@@ -517,15 +517,6 @@
 "ecart": 28
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 28
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -602,6 +593,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 31
 },
 {
 "id": "19",
@@ -856,15 +856,6 @@
 "ecart": 7
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 14
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -950,6 +941,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 14
 },
 {
 "id": "23",
@@ -1186,15 +1186,6 @@
 "ecart": 28
 },
 {
-"id": "15",
-"nom": "Jardinière menthes et thym",
-"court": "Menthes et thym",
-"besoin": "humide",
-"pluie": false,
-"regle": "seulement si c'est sec : les menthes, très peu le thym",
-"ecart": 14
-},
-{
 "id": "16",
 "nom": "Capillaire",
 "court": "Capillaire",
@@ -1271,6 +1262,15 @@
 "pluie": true,
 "regle": "par le dessus, puis vider l'eau écoulée",
 "ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 14
 },
 {
 "id": "23",
@@ -1540,7 +1540,7 @@
 "besoin": "humide",
 "pluie": false,
 "regle": "arroser les menthes aux extrémités, très peu le thym au milieu",
-"ecart": 14
+"ecart": 11
 },
 {
 "id": "16",
@@ -12968,6 +12968,138 @@
 "pluie": false,
 "regle": "si le pot est sec presque jusqu'en bas",
 "ecart": 18
+}
+]
+},
+{
+"date": "2028-01-06",
+"saison": "hiver",
+"plantes": [
+{
+"id": "2",
+"nom": "Caféier",
+"court": "Caféier",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que 1-2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "4",
+"nom": "Sarracénia pot gris",
+"court": "Sarracénia pot gris",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "5",
+"nom": "Sarracénia pot vert (taillé)",
+"court": "Sarracénia pot vert",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide, vérifier les cochenilles à la base",
+"ecart": 7
+},
+{
+"id": "6",
+"nom": "Sarracénia pot rouge",
+"court": "Sarracénia pot rouge",
+"besoin": "pluie",
+"pluie": true,
+"regle": "vider s'il y a plus de 1 cm d'eau, arroser seulement si ce n'est plus humide",
+"ecart": 7
+},
+{
+"id": "7",
+"nom": "Népenthès 'Bloody Mary'",
+"court": "Bloody Mary",
+"besoin": "pluie",
+"pluie": true,
+"regle": "par le dessus, puis vider l'eau écoulée",
+"ecart": 7
+},
+{
+"id": "8",
+"nom": "Népenthès terre cuite",
+"court": "Népenthès terre cuite",
+"besoin": "pluie",
+"pluie": true,
+"regle": "par le dessus, puis vider l'eau écoulée",
+"ecart": 7
+},
+{
+"id": "9",
+"nom": "Grand népenthès",
+"court": "Grand népenthès",
+"besoin": "pluie",
+"pluie": true,
+"regle": "le décrocher, arroser au-dessus de l'évier, égoutter 20-30 min",
+"ecart": 7
+},
+{
+"id": "10",
+"nom": "Monstera",
+"court": "Monstera",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 4-5 cm sont secs, puis vider la soucoupe",
+"ecart": 14
+},
+{
+"id": "12",
+"nom": "Basilic",
+"court": "Basilic",
+"besoin": "surface",
+"pluie": false,
+"regle": "un peu d'eau, si 2 cm sont secs",
+"ecart": 7
+},
+{
+"id": "15",
+"nom": "Jardinière menthes et thym",
+"court": "Menthes et thym",
+"besoin": "humide",
+"pluie": false,
+"regle": "seulement si c'est sec : les menthes, très peu le thym",
+"ecart": 14
+},
+{
+"id": "16",
+"nom": "Capillaire",
+"court": "Capillaire",
+"besoin": "humide",
+"pluie": false,
+"regle": "dès que la surface sèche, puis vider le cache-pot",
+"ecart": 7
+},
+{
+"id": "18b",
+"nom": "Mimosa sensitif",
+"court": "Mimosa",
+"besoin": "humide",
+"pluie": false,
+"regle": "un petit verre à son pied, sans tremper le bac",
+"ecart": 7
+},
+{
+"id": "23",
+"nom": "Callisia",
+"court": "Callisia",
+"besoin": "surface",
+"pluie": false,
+"regle": "si 1-2 cm sont secs, vider le cache-pot après 15-20 min",
+"ecart": 7
+},
+{
+"id": "25",
+"nom": "Jardinière suspendue",
+"court": "Jardinière suspendue",
+"besoin": "surface",
+"pluie": false,
+"regle": "un demi-verre chacun pour le lierre et le tradescantia, rien pour le hoya",
+"ecart": 14
 }
 ]
 }
